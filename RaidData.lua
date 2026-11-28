@@ -935,6 +935,11 @@ local RaidEncounterIDs = {
 			[3429] = "The Coiled Altar",
 			[3492] = "Ula'tek",
 		},
+
+		-- The Unbinding of Kith'ix
+		[1324] = {
+			[3513] = "Kith'ix",
+		},
 	}
 }
 for _, v in pairs(RaidEncounterIDs) do
@@ -1449,6 +1454,8 @@ local BossAdds = {
 		-- The Tidebound Grotto
 
 		-- The Venomous Abyss
+
+		-- The Unbinding of Kith'ix
 	}
 }
 for _, v in pairs(BossAdds) do
@@ -2079,6 +2086,8 @@ local RaidBosses = {
 		-- The Tidebound Grotto
 
 		-- The Venomous Abyss
+
+		-- The Unbinding of Kith'ix
 	}
 }
 for _, v in pairs(RaidBosses) do
@@ -2202,6 +2211,8 @@ local orderTable = {
 			[1305] = 12, -- Sporefall
 			[1317] = 12, -- The Tidebound Grotto
 			[1320] = 12, -- The Venomous Abyss
+			[1324] = 12, -- The Unbinding of Kith'ix
+
 	},
 	["instanceOrder"] = { -- Raid instances
 		-- Classic
@@ -2300,6 +2311,8 @@ local orderTable = {
 			[1305] = 4, -- Sporefall
 			[1317] = 5, -- The Tidebound Grotto
 			[1320] = 6, -- The Venomous Abyss
+			[1324] = 7, -- The Unbinding of Kith'ix
+
 	},
 	["encounterOrder"] = { -- Encounters
 		-- Classic
@@ -2868,6 +2881,9 @@ local orderTable = {
 				[3421] = 6, -- The Twin Fangs
 				[3429] = 7, -- The Coiled Altar
 				[3492] = 8, -- Ula'tek
+
+			-- The Unbinding of Kith'ix
+				[3513] = 1, -- Kith'ix
 
 	}
 }
