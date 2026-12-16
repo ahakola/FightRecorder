@@ -1572,6 +1572,13 @@ local BossAdds = {
 			[237192] = "Giga-Juiced Technician", -- Chrome King Gallywix (Phase 1)
 
 		-- Manaforge Omega
+			[241923] = "Arcane Echo", -- Forgeweaver Araz
+			[240905] = "Arcane Collector", -- Forgeweaver Araz
+			[241832] = "Shielded Attendant", -- Forgeweaver Araz
+			[233823] = "The Royal Voidwing", -- Nexus-King Salhadaar (Phase 2)
+			[241800] = "Manaforged Titan", -- Nexus-King Salhadaar (Phase 2 Intermission)
+			[241803] = "Nexus-Prince Ky'vor", -- Nexus-King Salhadaar (Phase 2 Intermission)
+			[241798] = "Nexus-Prince Xevvos" -- Nexus-King Salhadaar (Phase 2 Intermission)
 	},
 	Midnight = {
 		-- The Dreamrift
@@ -2355,6 +2362,20 @@ local RaidBosses = {
 			[231075] = "Chrome King Gallywix",
 
 		-- Manaforge Omega
+			[233814] = "Plexus Sentinel",
+			[233815] = "Loom'ithar",
+			[233816] = "Soulbinder Naazindhri",
+			[233817] = "Forgeweaver Araz",
+			[237661] = "Adarus Duskblaze", -- The Soul Hunters
+			[237660] = "Velaryn Bloodwrath", -- The Soul Hunters
+			[237662] = "Ilyssa Darksorrow", -- The Soul Hunters
+			[237861] = "Fractillus",
+			[237763] = "Nexus-King Salhadaar",
+			[241517] = "Dimensius", -- Dimensius, the All-Devouring (Phase 1)
+			[234478] = "Dimensius", -- Dimensius, the All-Devouring (Phase 2)
+			[245255] = "Artoshion", -- Dimensius, the All-Devouring (Phase 2)
+			[245222] = "Pargoth", -- Dimensius, the All-Devouring (Phase 2)
+			[233824] = "Dimensius" -- Dimensius, the All-Devouring (Phase 3)
 	},
 	Midnight = {
 		-- The Dreamrift
