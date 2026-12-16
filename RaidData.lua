@@ -1485,6 +1485,18 @@ local BossAdds = {
 			[168156] = "Remornia", -- Sire Denathrius (Phase 2)
 
 		-- Sanctum of Domination
+			[177117] = "Orb of Torment", -- Remnant of Ner'zhul
+			--[177268] = "Helm of Suffering", -- Remnant of Ner'zhul (80% HP) (Mythic)
+			--[177287] = "Malicious Gauntlets", -- Remnant of Ner'zhul (60% HP) (Mythic)
+			[177289] = "Rattlecage of Agony", -- Remnant of Ner'zhul (30% HP) (Mythic)
+			[175728] = "Garrosh Hellscream", -- Soulrender Dormazain
+			[179124] = "Shade of Destiny", -- Fatescribe Roh-Kalo (Phase 1 & 3)
+			[180323] = "Fatespawn Monstrosity", -- Fatescribe Roh-Kalo (Phase 2)
+			[176974] = "Soul Reaver", -- Kel'Thuzad (Heroic)
+			[176973] = "Unstoppable Abomination", -- Kel'Thuzad
+			[177889] = "Mawforged Souljudge", -- Sylvanas Windrunner (Phase 2)
+			[177891] = "Mawforged Summoner", -- Sylvanas Windrunner (Phase 2)
+			[177892] = "Mawforged Goliath", -- Sylvanas Windrunner (Phase 2)
 
 		-- Sepulcher of the First Ones
 	},
@@ -2185,6 +2197,20 @@ local RaidBosses = {
 			[167406] = "Sire Denathrius",
 
 		-- Sanctum of Domination
+			[175611] = "The Tarragrue",
+			[175725] = "Eye of the Jailer", -- Eye of the Jailer
+			[179942] = "Deathseeker Eye", -- Eye of the Jailer (Intermissions)
+			[177095] = "Kyra", -- The Nine (Phase 1)
+			[177094] = "Signe", -- The Nine (Phase 1)
+			[175726] = "Skyja", -- The Nine (Phase 2)
+			[175729] = "Remnant of Ner'zhul",
+			[175727] = "Soulrender Dormazain",
+			[176523] = "Painsmith Raznal",
+			[175731] = "Guardian of the First Ones",
+			[175730] = "Fatescribe Roh-Kalo",
+			[175559] = "Kel'Thuzad", -- Kel'Thuzad
+			[176929] = "Remnant of Kel'Thuzad", -- Kel'Thuzad
+			[175732] = "Sylvanas Windrunner",
 
 		-- Sepulcher of the First Ones
 	},
