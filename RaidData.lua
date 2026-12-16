@@ -1470,6 +1470,19 @@ local BossAdds = {
 	},
 	SL = {
 		-- Castle Nathria
+			[165067] = "Margore", -- Huntsman Altimor
+			[169457] = "Bargast", -- Huntsman Altimor (Spawns when Margore dies)
+			[171577] = "Ripped Soul", -- Huntsman Altimor (Bargast) (Friendly)
+			[171557] = "Shade of Bargast", -- Huntsman Altimor (Bargast)
+			[169458] = "Hecutis", -- Huntsman Altimor (Spawns when Bargast dies)
+			[165778] = "Essence Font", -- Sun King's Salvation (Friendly)
+			[165764] = "Rockbound Vanquisher", -- Sun King's Salvation
+			[172993] = "Afterimage of Castellan Niklaus", -- The Council of Blood
+			[172803] = "Afterimage of Baroness Frieda", -- The Council of Blood
+			[173053] = "Afterimage of Lord Stavros", -- The Council of Blood
+			[172858] = "Stone Legion Goliath", -- Stone Legion Generals
+			[174335] = "Stone Legion Skirmisher", -- Stone Legion Generals (Mythic)
+			[168156] = "Remornia", -- Sire Denathrius (Phase 2)
 
 		-- Sanctum of Domination
 
@@ -2156,6 +2169,20 @@ local RaidBosses = {
 	},
 	SL = {
 		-- Castle Nathria
+			[164406] = "Shriekwing",
+			[165066] = "Huntsman Altimor",
+			[165759] = "Kael'thas Sunstrider", -- Sun King's Salvation (Friendly)
+			[165805] = "Shade of Kael'thas", -- Sun King's Salvation (Fight ends when Kael'thas is healed and Shade is dead)
+			[166644] = "Artificer Xy'mox",
+			[164261] = "Hungering Destroyer",
+			[165521] = "Lady Inerva Darkvein",
+			[166971] = "Castellan Niklaus", -- The Council of Blood
+			[166969] = "Baroness Frieda", -- The Council of Blood
+			[166970] = "Lord Stavros", -- The Council of Blood
+			[164407] = "Sludgefist",
+			[168112] = "General Kaal", -- Stone Legion Generals (Phase 1 & 3)
+			[168113] = "General Grashaal", -- Stone Legion Generals (Phase 2 & 3)
+			[167406] = "Sire Denathrius",
 
 		-- Sanctum of Domination
 
