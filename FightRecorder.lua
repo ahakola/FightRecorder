@@ -81,21 +81,18 @@ local raidDifficulties = {
 
 --GLOBALS: _G, abs, C_AddOns, C_Map, C_Timer, ChatFrame3, ChatFrame4
 --GLOBALS: CreateColor, CreateFrame, date, DEBUG_CHAT_FRAME, DEFAULT_CHAT_FRAME
---GLOBALS: DifficultyUtil, EJ_GetDifficulty, EJ_GetEncounterInfoByIndex
---GLOBALS: EJ_GetInstanceByIndex, EJ_GetInstanceForMap, EJ_GetInstanceInfo
---GLOBALS: EJ_GetNumTiers, EJ_IsValidInstanceDifficulty, EJ_SelectInstance
---GLOBALS: EJ_SelectTier, EJ_SetDifficulty, format, GetBuildInfo
---GLOBALS: GetDifficultyInfo, GetGuildInfo, GetNumGroupMembers
---GLOBALS: GetRaidRosterInfo, GetServerTime, InCombatLockdown, InGuildParty
---GLOBALS: IsControlKeyDown, IsEncounterInProgress, IsLoggedIn, IsShiftKeyDown
---GLOBALS: math, next, NO, OKAY, print, select, setmetatable, SlashCmdList, sort
---GLOBALS: StaticPopup_Show, StaticPopupDialogs, string, strjoin, strtrim, table
---GLOBALS: tinsert, tostring, tostringall, tremove, type, UnitFullName
---GLOBALS: UnitIsVisible, unpack, wipe, WrapTextInColorCode, YES
-
--- Could these be replaced by something else?
---GLOBALS: PLAYER_DIFFICULTY1, PLAYER_DIFFICULTY2, PLAYER_DIFFICULTY6
---GLOBALS: PLAYER_DIFFICULTY_TIMEWALKER
+--GLOBALS: DifficultyUtil, EJ_GetCreatureInfo, EJ_GetDifficulty
+--GLOBALS: EJ_GetEncounterInfoByIndex, EJ_GetInstanceByIndex
+--GLOBALS: EJ_GetInstanceForMap, EJ_GetInstanceInfo, EJ_GetNumTiers
+--GLOBALS: EJ_IsValidInstanceDifficulty, EJ_SelectInstance, EJ_SelectTier
+--GLOBALS: EJ_SetDifficulty, format, GetBuildInfo, GetDifficultyInfo
+--GLOBALS: GetGuildInfo, GetNumGroupMembers, GetServerTime, InCombatLockdown
+--GLOBALS: InGuildParty, IsControlKeyDown, IsEncounterInProgress, IsLoggedIn
+--GLOBALS: IsShiftKeyDown, math, MAX_RAID_MEMBERS, next, NO, OKAY, print, select
+--GLOBALS: setmetatable, SlashCmdList, sort, StaticPopup_Show
+--GLOBALS: StaticPopupDialogs, string, strjoin, strtrim, table, tinsert
+--GLOBALS: tostring, tostringall, tremove, type, UnitFullName, UnitIsVisible
+--GLOBALS: UnitNameUnmodified, unpack, wipe, WrapTextInColorCode, YES
 
 
 --------------------------------------------------------------------------------

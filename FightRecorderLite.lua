@@ -54,13 +54,13 @@ local raidDifficulties = {
 
 -- GLOBALS: _G, C_AddOns, C_Map, ChatFrame3, ChatFrame4, CreateFrame
 -- GLOBALS: DEBUG_CHAT_FRAME, DEFAULT_CHAT_FRAME, DifficultyUtil
--- GLOBALS: EJ_GetDifficulty, EJ_GetEncounterInfoByIndex, EJ_GetInstanceByIndex
--- GLOBALS: EJ_GetInstanceForMap, EJ_GetInstanceInfo, EJ_GetNumTiers
--- GLOBALS: EJ_IsValidInstanceDifficulty, EJ_SelectInstance, EJ_SelectTier
--- GLOBALS: EJ_SetDifficulty, format, GetBuildInfo, IsEncounterInProgress
--- GLOBALS: IsLoggedIn, math, next, OKAY, pairs, select, SlashCmdList
--- GLOBALS: StaticPopup_Show, StaticPopupDialogs, string, strjoin, tostring
--- GLOBALS: tostringall, type, UnitFullName, wipe, WrapTextInColorCode
+-- GLOBALS: EJ_GetCreatureInfo, EJ_GetDifficulty, EJ_GetEncounterInfoByIndex
+-- GLOBALS: EJ_GetInstanceByIndex, EJ_GetInstanceForMap, EJ_GetInstanceInfo
+-- GLOBALS: EJ_GetNumTiers, EJ_IsValidInstanceDifficulty, EJ_SelectInstance
+-- GLOBALS: EJ_SelectTier, EJ_SetDifficulty, format, GetBuildInfo
+-- GLOBALS: IsEncounterInProgress, IsLoggedIn, math, next, OKAY, pairs, select
+-- GLOBALS: SlashCmdList, StaticPopup_Show, StaticPopupDialogs, string, strjoin
+-- GLOBALS: tostring, tostringall, type, UnitFullName, wipe, WrapTextInColorCode
 
 
 --------------------------------------------------------------------------------
