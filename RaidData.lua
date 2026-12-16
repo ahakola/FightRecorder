@@ -142,7 +142,7 @@ local instanceIDFixes = {
 			[1143] = 759, -- "Yogg-Saron"
 
 		-- Battle of Dazar'alor (Battle of Dazar'alor)
-			[2280] = 1176, -- "Stormwall Blockade" P1
+			[2280] = 1176, -- "Stormwall Blockade" (Phase 1)
 
 		-- Ny'alotha, the Waking City (Vision of Destiny)
 			[2329] = 1180, -- "Wrathion" (uiMapID 1580)
@@ -301,7 +301,7 @@ local RaidEncounterIDs = {
 			[717] = "C'thun"
 		},
 
-		-- Blackrock Depths (WoW 20th Anniversary Update)
+		-- Blackrock Depths (WoW 20th Anniversary Update, limited time event during TWW)
 		[1301] = {
 			[3042] = "Lord Roccor",
 			[3044] = "Bael'Gar",
@@ -966,11 +966,11 @@ local BossAdds = {
 	TBC = {
 		-- Karazhan
 			--[[
-			-- Opera Hall START
-				[17543] = "Strawman", -- Wizard of Oz P1
-				[17546] = "Roar", -- Wizard of Oz P1
-				[17547] = "Tinhead", -- Wizard of Oz P1
-			-- Opera Hall END
+			-- Opera Event START
+				[17543] = "Strawman", -- The Wizard of Oz (Phase 1)
+				[17546] = "Roar", -- The Wizard of Oz (Phase 1)
+				[17547] = "Tinhead", -- The Wizard of Oz (Phase 1)
+			-- Opera Event END
 			[17229] = "Kil'rek", -- Terestian Illhoof
 			-- Chess Event START
 				[17211] = "Human Footman",
@@ -1105,19 +1105,19 @@ local BossAdds = {
 			[33202] = "Ancient Water Spirit", -- Freya
 			[33203] = "Ancient Conservator", -- Freya
 			[33228] = "Eonar's Gift", -- Freya
-			[34362] = "Proximity Mine", -- Mimiron P1
-			[33836] = "Bomb Bot", -- Mimiron P3
-			[33855] = "Junk Bot", -- Mimiron P3
-			[34057] = "Assault Bot", -- Mimiron P3
-			[34147] = "Emergency Fire Bot", -- Mimiron P3 (HM)
+			[34362] = "Proximity Mine", -- Mimiron (Phase 1)
+			[33836] = "Bomb Bot", -- Mimiron (Phase 3)
+			[33855] = "Junk Bot", -- Mimiron (Phase 3)
+			[34057] = "Assault Bot", -- Mimiron (Phase 3)
+			[34147] = "Emergency Fire Bot", -- Mimiron (Phase 3) (Hardmode)
 			[33488] = "Saronite Vapors", -- General Vezax
-			[33524] = "Saronite Animus", -- General Vezax (HM)
-			[33136] = "Guardian of Yogg-Saron", -- Yogg-Saron P2
-			[33983] = "Constrictor Tentacle", -- Yogg-Saron P2
-			[33966] = "Crusher Tentacle", -- Yogg-Saron P2
-			[33985] = "Corruptor Tentacle", -- Yogg-Saron P2
-			[33716] = "Influence Tentacle", -- Yogg-Saron P2 (The Mind's Eye)
-			[33988] = "Immortal Guardian", -- Yogg-Saron P3
+			[33524] = "Saronite Animus", -- General Vezax (Hardmode)
+			[33136] = "Guardian of Yogg-Saron", -- Yogg-Saron (Phase 2)
+			[33983] = "Constrictor Tentacle", -- Yogg-Saron (Phase 2)
+			[33966] = "Crusher Tentacle", -- Yogg-Saron (Phase 2)
+			[33985] = "Corruptor Tentacle", -- Yogg-Saron (Phase 2)
+			[33716] = "Influence Tentacle", -- Yogg-Saron (Phase 2) (The Mind's Eye)
+			[33988] = "Immortal Guardian", -- Yogg-Saron (Phase 3)
 			[32955] = "Collapsing Star", -- Algalon the Observer
 			[33052] = "Living Constellation", -- Algalon the Observer
 			[33089] = "Dark Matter", -- Algalon the Observer
@@ -1125,7 +1125,7 @@ local BossAdds = {
 
 		-- Trial of the Crusader
 			--[[
-			[34800] = "Snobold Vassal", -- Northrend Beasts P1
+			[34800] = "Snobold Vassal", -- Northrend Beasts (Phase 1)
 			[34815] = "Felflame Infernal", -- Lord Jaraxxus
 			[34826] = "Mistress of Pain", -- Lord Jaraxxus
 			-- Faction Champions START
@@ -1140,8 +1140,8 @@ local BossAdds = {
 
 		-- Onyxia's Lair
 			--[[
-			[11262] = "Onyxian Whelp", -- Onyxia P2
-			[36561] = "Onyxian Lair Guard", -- Onyxia P2
+			[11262] = "Onyxian Whelp", -- Onyxia (Phase 2)
+			[36561] = "Onyxian Lair Guard", -- Onyxia (Phase 2)
 			]]--
 
 		-- Icecrown Citadel
@@ -1178,7 +1178,7 @@ local BossAdds = {
 	},
 	Cata = {
 		-- Blackwing Descent
-			[41948] = "Chromatic Prototype", -- Nefarian P2
+			[41948] = "Chromatic Prototype", -- Nefarian (Phase 2)
 
 		-- The Bastion of Twilight
 			[46277] = "Calen", -- Sinestra
@@ -1243,7 +1243,7 @@ local BossAdds = {
 			[71694] = "Deactivated Electromagnet", -- Siegecrafter Blackfuse
 			[71751] = "Deactivated Laser Turret", -- Siegecrafter Blackfuse
 			[71790] = "Disassembled Crawler Mines", -- Siegecrafter Blackfuse
-			[71984] = "Siege Engineer" -- Garrosh Hellscream P1
+			[71984] = "Siege Engineer" -- Garrosh Hellscream (Phase 1)
 	},
 	WoD = {
 		-- Highmaul
@@ -1278,22 +1278,22 @@ local BossAdds = {
 			[93369] = "Hulking Terror", -- Kilrogg Deadeye
 			[96077] = "Fel Blood Globule", -- Kilrogg Deadeye
 			[90570] = "Gorebound Spirit", -- Gorefiend
-			[91539] = "Fel Raven", -- Shadow-Lord Iskar Air P3
-			[91541] = "Shadowfel Warden", -- Shadow-Lord Iskar Air P2 & P3
-			[91543] = "Corrupted Talonpriest", -- Shadow-Lord Iskar Air P1-P3
+			[91539] = "Fel Raven", -- Shadow-Lord Iskar Air (Phase 3)
+			[91541] = "Shadowfel Warden", -- Shadow-Lord Iskar Air (Phase 2-3)
+			[91543] = "Corrupted Talonpriest", -- Shadow-Lord Iskar Air (Phase 1 & 3)
 			[93625] = "Phantasmal Resonance", -- Shadow-Lord Iskar (Mythic)
 			[90296] = "Soulbound Construct", -- Socrethar the Eternal
-			[94185] = "Vanguard Akkelion", -- Xhul'horac P1
-			[94239] = "Omnus", -- Xhul'horac P2
-			[90270] = "Ancient Enforcer", -- Tyrant Velhari P1 (90% HP)
-			[90271] = "Ancient Harbinger", -- Tyrant Velhari P2 (60% HP)
-			[90272] = "Ancient Sovereign", -- Tyrant Velhari P3 (30% HP)
-			[91241] = "Doom Lord", --"Doom Lord Kaz'eth", -- Mannoroth P1-P3
-			[91305] = "Fel Iron Summoner", -- Mannoroth P1
+			[94185] = "Vanguard Akkelion", -- Xhul'horac (Phase 1)
+			[94239] = "Omnus", -- Xhul'horac (Phase 2)
+			[90270] = "Ancient Enforcer", -- Tyrant Velhari (Phase 1) (90% HP)
+			[90271] = "Ancient Harbinger", -- Tyrant Velhari (Phase 2) (60% HP)
+			[90272] = "Ancient Sovereign", -- Tyrant Velhari (Phase 3) (30% HP)
+			[91241] = "Doom Lord", --"Doom Lord Kaz'eth", -- Mannoroth (Phase 1 & 3)
+			[91305] = "Fel Iron Summoner", -- Mannoroth (Phase 1)
 			[92208] = "Doomfire Spirit", -- Archimonde
 			[92740] = "Hellfire Deathcaller", -- Archimonde
 			[93615] = "Felborne Overfiend", -- Archimonde
-			[96119] = "Source of Chaos", -- Archimonde P3 (Mythic)
+			[96119] = "Source of Chaos" -- Archimonde (Phase 3) (Mythic)
 	},
 	Legion = {
 		-- The Emerald Nightmare
@@ -1405,11 +1405,11 @@ local BossAdds = {
 			[152312] = "Azsh'ari Witch", -- Orgozoa
 			[152313] = "Dreadcoil Hulk", -- Orgozoa
 			[153335] = "Potent Spark", -- The Queen's Court
-			[153059] = "Aethanel", -- Queen Azshara P1
-			[153060] = "Cyranus", -- Queen Azshara P1
-			[153064] = "Overzealous Hulk", -- Queen Azshara P1
-			[153090] = "Lady Venomtongue", -- Queen Azshara P3
-			[153091] = "Serena Scarscale", -- Queen Azshara P3
+			[153059] = "Aethanel", -- Queen Azshara (Phase 1)
+			[153060] = "Cyranus", -- Queen Azshara (Phase 1)
+			[153064] = "Overzealous Hulk", -- Queen Azshara (Phase 1)
+			[153090] = "Lady Venomtongue", -- Queen Azshara (Phase 3)
+			[153091] = "Serena Scarscale", -- Queen Azshara (Phase 3)
 
 		-- Ny'alotha, the Waking City
 			[156650] = "Dark Manifestation", -- Maut
@@ -1423,9 +1423,9 @@ local BossAdds = {
 			[157366] = "Void Hunter", -- Ra-den the Despoiled (Void-Phase)
 			[157365] = "Crackling Stalker", -- Ra-den the Despoiled (Vita-Phase)
 			[157442] = "Gaze of Madness", -- Carapace of N'Zoth (Heroic)
-			[158376] = "Psychus", -- N'Zoth the Corruptor P1 & P2
-			[158367] = "Basher Tentacle", -- N'Zoth the Corruptor P2
-			[162933] = "Thought Harvester" -- N'Zoth the Corruptor P3
+			[158376] = "Psychus", -- N'Zoth the Corruptor (Phase 1-2)
+			[158367] = "Basher Tentacle", -- N'Zoth the Corruptor (Phase 2)
+			[162933] = "Thought Harvester" -- N'Zoth the Corruptor (Phase 3)
 	},
 	SL = {
 		-- Castle Nathria
@@ -1521,19 +1521,22 @@ local RaidBosses = {
 			[15275] = "Emperor Vek'nilash", -- Twin Emperors
 			[15276] = "Emperor Vek'lor", -- Twin Emperors
 			[15517] = "Ouro",
-			[15589] = "Eye of C'Thun", -- C'thun P1
-			[15727] = "C'Thun" -- C'thun P2
+			[15589] = "Eye of C'Thun", -- C'thun (Phase 1)
+			[15727] = "C'Thun", -- C'thun (Phase 2)
 	},
 	TBC = {
 		-- Karazhan
-			--[16151] = "Midnight", -- Attumen the Huntsman P1
-			[16152] = "Attumen the Huntsman", -- Attumen the Huntsman P2
+			--[16151] = "Midnight", -- Attumen the Huntsman (Phase 1)
+			[16152] = "Attumen the Huntsman", -- Attumen the Huntsman (Phase 2)
 			[15687] = "Moroes",
 			[16457] = "Maiden of Virtue",
-			-- Opera Hall START
-				[17535] = "Dorothee", -- Wizard of Oz P1
-				[18168] = "The Crone", -- Wizard of Oz P2
-			-- Opera Hall END
+			-- Opera Event START
+				[17535] = "Dorothee", -- The Wizard of Oz (Phase 1)
+				[18168] = "The Crone", -- The Wizard of Oz (Phase 2)
+				[17521] = "The Big Bad Wolf", -- Red Riding Hood
+				[17533] = "Romulo", -- Romulo and Julianne
+				[17534] = "Julianne", -- Romulo and Julianne
+			-- Opera Event END
 			[15691] = "The Curator",
 			[16524] = "Shade of Aran",
 			[15688] = "Terestian Illhoof",
@@ -1556,7 +1559,7 @@ local RaidBosses = {
 			[21216] = "Hydross the Unstable",
 			[21217] = "The Lurker Below",
 			[21215] = "Leotheras the Blind",
-			--[21875] = "Shadow of Leotheras", -- Leotheras the Blind P2
+			--[21875] = "Shadow of Leotheras", -- Leotheras the Blind (Phase 2)
 			[21214] = "Fathom-Lord Karathress",
 			[21213] = "Morogrim Tidewalker",
 			[21212] = "Lady Vashj",
@@ -1581,9 +1584,9 @@ local RaidBosses = {
 			--[23191] = "Akama", -- Shade of Akama
 			[22871] = "Teron Gorefiend",
 			[22948] = "Gurtogg Bloodboil",
-			[23418] = "Essence of Suffering", -- Reliquary of Souls P1
-			[23419] = "Essence of Desire", -- Reliquary of Souls P2
-			[23420] = "Essence of Anger", -- Reliquary of Souls P3
+			[23418] = "Essence of Suffering", -- Reliquary of Souls (Phase 1)
+			[23419] = "Essence of Desire", -- Reliquary of Souls (Phase 2)
+			[23420] = "Essence of Anger", -- Reliquary of Souls (Phase 3)
 			[22947] = "Mother Shahraz",
 			[22949] = "Gathios the Shatterer", -- The Illidari Council
 			[22950] = "High Nethermancer Zerevor", -- The Illidari Council
@@ -1599,7 +1602,8 @@ local RaidBosses = {
 			[25165] = "Lady Sacrolash", -- Eredar Twins
 			[25166] = "Grand Warlock Alythess", -- Eredar Twins
 			--[25741] = "M'uru", -- M'uru P1
-			[25840] = "Entropius", -- M'uru P2
+			--[25741] = "M'uru", -- M'uru (Phase 1)
+			[25840] = "Entropius", -- M'uru (Phase 2)
 			[25315] = "Kil'jaeden"
 	},
 	Wrath = {
@@ -1631,8 +1635,8 @@ local RaidBosses = {
 			[16028] = "Patchwerk",
 			[15931] = "Grobbulus",
 			[15932] = "Gluth",
-			--[15929] = "Stalagg", -- Thaddius P1
-			--[15930] = "Feugen", -- Thaddius P1
+			--[15929] = "Stalagg", -- Thaddius (Phase 1)
+			--[15930] = "Feugen", -- Thaddius (Phase 1)
 			[15928] = "Thaddius",
 			[15989] = "Sapphiron",
 			[15990] = "Kel'Thuzad",
@@ -1660,20 +1664,20 @@ local RaidBosses = {
 			--[32914] = "Elder Stonebark", -- Freya
 			--[32915] = "Elder Brightleaf", -- Freya
 			--[33350] = "Mimiron",
-			[33432] = "Leviathan Mk II", -- Mimiron P1/P4
-			[33651] = "VX-001", -- Mimiron P2/P4
-			[33670] = "Aerial Command Unit", -- Mimiron P3/P4
+			[33432] = "Leviathan Mk II", -- Mimiron (Phase 1/4)
+			[33651] = "VX-001", -- Mimiron (Phase 2/4)
+			[33670] = "Aerial Command Unit", -- Mimiron (Phase 3/4)
 			[33271] = "General Vezax",
-			[33134] = "Sara", -- Yogg-Saron P1
-			[33288] = "Yogg-Saron", -- Yogg-Saron P2/P3
-			--[33890] = "Brain of Yogg-Saron", -- Yogg-Saron P2 (The Mind's Eye)
+			[33134] = "Sara", -- Yogg-Saron (Phase 1)
+			[33288] = "Yogg-Saron", -- Yogg-Saron (Phase 2-3)
+			--[33890] = "Brain of Yogg-Saron", -- Yogg-Saron (Phase 2) (The Mind's Eye)
 			[32871] = "Algalon the Observer",
 
 		-- Trial of the Crusader
-			[34796] = "Gormok the Impaler", -- Northrend Beasts P1
-			[34799] = "Dreadscale", -- Northrend Beasts P2
-			[35144] = "Acidmaw", -- Northrend Beasts P2
-			[34797] = "Icehowl", -- Northrend Beasts P3
+			[34796] = "Gormok the Impaler", -- Northrend Beasts (Phase 1)
+			[34799] = "Dreadscale", -- Northrend Beasts (Phase 2)
+			[35144] = "Acidmaw", -- Northrend Beasts (Phase 2)
+			[34797] = "Icehowl", -- Northrend Beasts (Phase 3)
 			[34780] = "Lord Jaraxxus",
 			-- Faction Champions START
 				-- Horde
@@ -1712,7 +1716,7 @@ local RaidBosses = {
 			[37972] = "Prince Keleseth", -- Blood Council
 			[37973] = "Prince Taldaram", -- Blood Council
 			[37955] = "Blood-Queen Lana'thel",
-			[36789] = "Valithria Dreamwalker",
+			[36789] = "Valithria Dreamwalker", -- (Friendly)
 			[36853] = "Sindragosa",
 			[36597] = "The Lich King",
 
@@ -1720,8 +1724,8 @@ local RaidBosses = {
 			[39751] = "Baltharus the Warborn",
 			[39747] = "Saviana Ragefire",
 			[39746] = "General Zarithrian",
-			[39863] = "Halion", -- Physical realm Halion (P1/P3)
-			[40142] = "Halion" -- Twilight realm Halion (P2/P3)
+			[39863] = "Halion", -- Physical realm Halion (Phase 1/3)
+			[40142] = "Halion" -- Twilight realm Halion (Phase 2/3)
 	},
 	Cata = {
 		-- Baradin Hold
@@ -1738,8 +1742,8 @@ local RaidBosses = {
 			[41442] = "Atramedes",
 			[43296] = "Chimaeron",
 			[41378] = "Maloriak",			
-			[41270] = "Onyxia", -- Nefarian P1
-			[41376] = "Nefarian",
+			[41270] = "Onyxia", -- Nefarian's End (Phase 1)
+			[41376] = "Nefarian", -- Nefarian's End
 
 		-- Throne of the Four Winds
 			[45870] = "Anshal", -- Conclave of Wind
@@ -1752,10 +1756,11 @@ local RaidBosses = {
 			[45992] = "Valiona", -- Theralion and Valiona
 			[45993] = "Theralion", -- Theralion and Valiona
 			[43686] = "Ignacious", -- Ascendant Council
-			[43687] = "Feludius", -- Ascendant Council
-			[43688] = "Arion", -- Ascendant Council
-			[43689] = "Terrastra", -- Ascendant Council
-			[43735] = "Elementium Monstrosity", -- Ascendant Council
+			[43687] = "Feludius", -- Ascendant Council (Phase 1)
+			[43686] = "Ignacious", -- Ascendant Council (Phase 1)
+			[43688] = "Arion", -- Ascendant Council (Phase 2)
+			[43689] = "Terrastra", -- Ascendant Council (Phase 2)
+			[43735] = "Elementium Monstrosity", -- Ascendant Council (Phase 3)
 			[43324] = "Cho'gall",
 			[45213] = "Sinestra",
 
@@ -1782,10 +1787,10 @@ local RaidBosses = {
 			[56341] = "Burning Tendons", -- Spine of Deathwing
 			[56167] = "Arm Tentacle", -- Madness of Deathwing (Ysera's platform)
 			[56168] = "Wing Tentacle", -- Madness of Deathwing (Alexstrasza's & Kalecgos' platform, same creatureID for both)
-			[56173] = "Deathwing", -- Madness of Deathwing P1
+			[56173] = "Deathwing", -- Madness of Deathwing (Phase 1)
 			[56471] = "Mutated Corruption", -- Madness of Deathwing
 			[56846] = "Arm Tentacle", -- Madness of Deathwing (Nozdormu's platform)
-			[57962] = "Deathwing" -- -- Madness of Deathwing P2
+			[57962] = "Deathwing" -- -- Madness of Deathwing (Phase 2)
 	},
 	MoP = {
 		-- Mogu'shan Vaults
@@ -1902,7 +1907,9 @@ local RaidBosses = {
 			[76806] = "Heart of the Mountain", -- Blast Furnace P3
 			[76808] = "Heat Regulator", -- Blast Furnace P1
 			[76809] = "Foreman Feldspar", -- Blast Furnace
-			[76815] = "Primal Elementalist", -- Blast Furnace P2
+			[76808] = "Heat Regulator", -- Blast Furnace (Phase 1)
+			[76815] = "Primal Elementalist", -- Blast Furnace (Phase 2)
+			[76806] = "Heart of the Mountain", -- Blast Furnace (Phase 3)
 			[77692] = "Kromog", -- Kromog, Legend of the Mountain
 			[77231] = "Enforcer Sorka", -- The Iron Maidens
 			[77477] = "Marak the Blooded", -- The Iron Maidens
@@ -1973,9 +1980,9 @@ local RaidBosses = {
 			[118523] = "Huntress Kasparian", -- Sisters of the Moon
 			[118374] = "Captain Yathae Moonstrike", -- Sisters of the Moon
 			[115767] = "Mistress Sassz'ine",
-			[118462] = "Soul Queen Dejahna", -- The Desolate Host
-			[118460] = "Engine of Souls", -- The Desolate Host
-			[119072] = "The Desolate Host", -- The Desolate Host
+			[118460] = "Engine of Souls", -- The Desolate Host (Corporeal Realm)
+			[118462] = "Soul Queen Dejahna", -- The Desolate Host (Spirit Realm)
+			[119072] = "The Desolate Host", -- The Desolate Host (Phase 2)
 			[118289] = "Maiden of Vigilance",
 			[116939] = "Fallen Avatar",
 			[117269] = "Kil'jaeden",
@@ -2138,7 +2145,7 @@ local orderTable = {
 			[742] = 1, -- Blackwing Lair
 			[743] = 1, -- Ruins of Ahn'Qiraj
 			[744] = 1, -- Temple of Ahn'Qiraj
-			[1301] = 1, -- Blackrock Depths (WoW 20th Anniversary Update)
+			[1301] = 1, -- Blackrock Depths (WoW 20th Anniversary Update, limited time event during TWW)
 
 		-- TBC
 			[745] = 2, -- Karazhan
