@@ -782,44 +782,44 @@ local RaidEncounterIDs = {
 		-- Castle Nathria
 		[1190] = {
 			[2398] = "Shriekwing",
-			[2398] = "Huntsman Altimor",
-			[2398] = "Sun King's Salvation",
-			[2398] = "Artificer Xy'mox",
-			[2398] = "Hungering Destroyer",
-			[2398] = "Lady Inerva Darkvein",
-			[2398] = "The Council of Blood",
-			[2398] = "Sludgefist",
-			[2398] = "Stone Legion Generals",
-			[2398] = "Sire Denathrius"
+			[2418] = "Huntsman Altimor",
+			[2402] = "Sun King's Salvation",
+			[2405] = "Artificer Xy'mox",
+			[2383] = "Hungering Destroyer",
+			[2406] = "Lady Inerva Darkvein",
+			[2412] = "The Council of Blood",
+			[2399] = "Sludgefist",
+			[2417] = "Stone Legion Generals",
+			[2407] = "Sire Denathrius"
 		},
 
 		-- Sanctum of Domination
 		[1193] = {
 			[2423] = "The Tarragrue",
-			[2423] = "The Eye of the Jailer",
-			[2423] = "The Nine",
-			[2423] = "Remnant of Ner'zhul",
-			[2423] = "Soulrender Dormazain",
-			[2423] = "Painsmith Raznal",
-			[2423] = "Guardian of the First Ones",
-			[2423] = "Fatescribe Roh-Kalo",
-			[2423] = "Kel'Thuzad",
-			[2423] = "Sylvanas Windrunner"
+			[2433] = "The Eye of the Jailer",
+			[2429] = "The Nine",
+			[2432] = "Remnant of Ner'zhul",
+			[2434] = "Soulrender Dormazain",
+			[2430] = "Painsmith Raznal",
+			[2436] = "Guardian of the First Ones",
+			[2431] = "Fatescribe Roh-Kalo",
+			[2422] = "Kel'Thuzad",
+			[2435] = "Sylvanas Windrunner"
 		},
 
 		-- Sepulcher of the First Ones
 		[1195] = {
 			[2512] = "Vigilant Guardian",
-			[2512] = "Skolex, the Insatiable Ravener",
-			[2512] = "Artificer Xy'mox",
-			[2512] = "Dausegne, the Fallen Oracle",
-			[2512] = "Prototype Pantheon",
-			[2512] = "Lihuvim, Principal Architect",
-			[2512] = "Halondrus the Reclaimer",
-			[2512] = "Anduin Wrynn",
-			[2512] = "Lords of Dread",
-			[2512] = "Rygelon",
-			[2512] = "The Jailer"
+			[2542] = "Skolex, the Insatiable Ravener",
+			[2553] = "Artificer Xy'mox",
+			[2540] = "Dausegne, the Fallen Oracle",
+			[2544] = "Prototype Pantheon",
+			[2539] = "Lihuvim, Principal Architect",
+			[2529] = "Halondrus the Reclaimer",
+			[2546] = "Anduin Wrynn",
+			[2543] = "Lords of Dread",
+			[2549] = "Rygelon",
+			[2537] = "The Jailer"
 		}
 	},
 	DF = {
@@ -2757,40 +2757,40 @@ local orderTable = {
 		-- SL
 			-- Castle Nathria
 				[2398] = 1, -- Shriekwing
-				[2398] = 2, -- Huntsman Altimor
-				[2398] = 3, -- Sun King's Salvation
-				[2398] = 4, -- Artificer Xy'mox
-				[2398] = 5, -- Hungering Destroyer
-				[2398] = 6, -- Lady Inerva Darkvein
-				[2398] = 7, -- The Council of Blood
-				[2398] = 8, -- Sludgefist
-				[2398] = 9, -- Stone Legion Generals
-				[2398] = 10, -- Sire Denathrius
+				[2418] = 2, -- Huntsman Altimor
+				[2402] = 3, -- Sun King's Salvation
+				[2405] = 4, -- Artificer Xy'mox
+				[2383] = 5, -- Hungering Destroyer
+				[2406] = 6, -- Lady Inerva Darkvein
+				[2412] = 7, -- The Council of Blood
+				[2399] = 8, -- Sludgefist
+				[2417] = 9, -- Stone Legion Generals
+				[2407] = 10, -- Sire Denathrius
 
 			-- Sanctum of Domination
 				[2423] = 1, -- The Tarragrue
-				[2423] = 2, -- The Eye of the Jailer
-				[2423] = 3, -- The Nine
-				[2423] = 4, -- Remnant of Ner'zhul
-				[2423] = 5, -- Soulrender Dormazain
-				[2423] = 6, -- Painsmith Raznal
-				[2423] = 7, -- Guardian of the First Ones
-				[2423] = 8, -- Fatescribe Roh-Kalo
-				[2423] = 9, -- Kel'Thuzad
-				[2423] = 10, -- Sylvanas Windrunner
+				[2433] = 2, -- The Eye of the Jailer
+				[2429] = 3, -- The Nine
+				[2432] = 4, -- Remnant of Ner'zhul
+				[2434] = 5, -- Soulrender Dormazain
+				[2430] = 6, -- Painsmith Raznal
+				[2436] = 7, -- Guardian of the First Ones
+				[2431] = 8, -- Fatescribe Roh-Kalo
+				[2422] = 9, -- Kel'Thuzad
+				[2435] = 10, -- Sylvanas Windrunner
 
 			-- Sepulcher of the First Ones
 				[2512] = 1, -- Vigilant Guardian
-				[2512] = 2, -- Skolex, the Insatiable Ravener
-				[2512] = 3, -- Artificer Xy'mox
-				[2512] = 4, -- Dausegne, the Fallen Oracle
-				[2512] = 5, -- Prototype Pantheon
-				[2512] = 6, -- Lihuvim, Principal Architect
-				[2512] = 7, -- Halondrus the Reclaimer
-				[2512] = 8, -- Anduin Wrynn
-				[2512] = 9, -- Lords of Dread
-				[2512] = 10, -- Rygelon
-				[2512] = 11, -- The Jailer
+				[2542] = 2, -- Skolex, the Insatiable Ravener
+				[2553] = 3, -- Artificer Xy'mox
+				[2540] = 4, -- Dausegne, the Fallen Oracle
+				[2544] = 5, -- Prototype Pantheon
+				[2539] = 6, -- Lihuvim, Principal Architect
+				[2529] = 7, -- Halondrus the Reclaimer
+				[2546] = 8, -- Anduin Wrynn
+				[2543] = 9, -- Lords of Dread
+				[2549] = 10, -- Rygelon
+				[2537] = 11, -- The Jailer
 
 		-- DF
 			-- Vault of the Incarnates
