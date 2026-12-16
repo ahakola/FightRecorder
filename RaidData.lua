@@ -2196,6 +2196,7 @@ for _, v in pairs(RaidBosses) do
 		ns.RaidBosses[creatureID] = bossName
 	end
 end
+-- /run local g=UnitGUID("target"); if g then local _,_,_,_,_,id=strsplit("-",g); print(string.format("[%s] = \"%s\",", id, UnitName("target"))) end
 
 
 --[[----------------------------------------------------------------------------
@@ -2225,6 +2226,10 @@ end
 	Table ["encounterOrder"] (list of Raid Encounters)
 		[encounterID] = ORDER
 		Sort encounterIDs inside their own instanceIDs based on ORDER.
+
+	N.B.: The "instanceID" used here is actually "JournalInstanceID" taken from
+	the EncounterJournal, and not any areaID or mapID from GetInstanceInfo()
+	function, or UiMapID from C_Map.GetBestMapForUnit("player") function!
 ----------------------------------------------------------------------------]]--
 local orderTable = {
 	["instanceExpansionOrder"] = { -- Instance parent Expansion
@@ -2319,10 +2324,13 @@ local orderTable = {
 		-- Classic
 			[1] = 0, -- Separator
 			[741] = 1, -- Molten Core
-			[742] = 2, -- Blackwing Lair
-			[743] = 3, -- Ruins of Ahn'Qiraj
-			[744] = 4, -- Temple of Ahn'Qiraj
-			[1301] = 5, -- Blackrock Depths (WoW 20th Anniversary Update)
+			--[instanceId missing] = 2, -- Onyxia's Lair
+			[742] = 3, -- Blackwing Lair
+			--[instanceId missing] = 4, -- Zul'Gurub
+			[743] = 5, -- Ruins of Ahn'Qiraj
+			[744] = 6, -- Temple of Ahn'Qiraj
+			--[instanceId missing] = 7, -- Naxxramas
+			[1301] = 8, -- Blackrock Depths (WoW 20th Anniversary Update, limited time event during TWW)
 
 		-- TBC
 			[2] = 0, -- Separator
@@ -2333,7 +2341,8 @@ local orderTable = {
 			[749] = 5, -- The Eye
 			[750] = 6, -- The Battle for Mount Hyjal
 			[751] = 7, -- Black Temple
-			[752] = 8, -- Sunwell Plateau
+			--[instanceId missing] = 8, -- Zul'Aman
+			[752] = 9, -- Sunwell Plateau
 
 		-- Wrath
 			[3] = 0, -- Separator
@@ -2406,13 +2415,14 @@ local orderTable = {
 
 		-- Midnight
 			[12] = 0, -- Separator
-			[1314] = 1, -- The Dreamrift
+			[1314] = 1, -- The Dreamrift *
 			[1307] = 2, -- The Voidspire
 			[1308] = 3, -- March on Quel'Danas
-			[1305] = 4, -- Sporefall
-			[1317] = 5, -- The Tidebound Grotto
+			[1305] = 4, -- Sporefall *
+			[1317] = 5, -- The Tidebound Grotto *
 			[1320] = 6, -- The Venomous Abyss
-			[1324] = 7, -- The Unbinding of Kith'ix
+			[1324] = 7, -- The Unbinding of Kith'ix *
+			-- *) Are these supposed to be instanced replacements for world bosses?
 
 	},
 	["encounterOrder"] = { -- Encounters
