@@ -1516,6 +1516,24 @@ local BossAdds = {
 	},
 	DF = {
 		-- Vault of the Incarnates
+			[199233] = "Flamescale Captain", -- Eranog
+			[189234] = "Frostbreath Arachnid", -- Sennarth, the Cold Breath
+			[197671] = "Volatile Infuser", -- Dathea, Ascended (On Mythic these spawn as "Dormant Infuser" waiting to be empowered)
+			[192766] = "Tectonic Crusher", -- Kurog Grimtotem
+			[190686] = "Frozen Destroyer", -- Kurog Grimtotem
+			[223777] = "Blazing Fiend", -- Kurog Grimtotem
+			[190690] = "Thundering Ravager", -- Kurog Grimtotem
+			[197595] = "Earthwrought Smasher", -- Kurog Grimtotem (Mythic)
+			[198308] = "Frostwrought Dominator", -- Kurog Grimtotem (Mythic)
+			[198311] = "Flamewrought Eradicator", -- Kurog Grimtotem (Mythic)
+			[198326] = "Stormwrought Despoiler", -- Kurog Grimtotem (Mythic)
+			[191222] = "Juvenile Frost Proto-Dragon", -- Broodkeeper Diurna
+			[191225] = "Tarasek Earthreaver", -- Broodkeeper Diurna
+			[191230] = "Dragonspawn Flamebender", -- Broodkeeper Diurna
+			[191232] = "Drakonid Stormbringer", -- Broodkeeper Diurna
+			[193760] = "Surging Ruiner", -- Raszageth the Storm-Eater
+			[246228] = "Colossal Stormfiend", -- Raszageth the Storm-Eater
+			[200943] = "Electrified Colossal Stormfiend", -- Raszageth the Storm-Eater (Mythic)
 
 		-- Aberrus, the Shadowed Crucible
 
@@ -2245,6 +2263,17 @@ local RaidBosses = {
 	},
 	DF = {
 		-- Vault of the Incarnates
+			[184972] = "Eranog",
+			[190496] = "Terros",
+			[187771] = "Kadros Icewrath", -- The Primal Council
+			[187768] = "Dathea Stormlash", -- The Primal Council
+			[187772] = "Opalfang", -- The Primal Council
+			[187767] = "Embar Firepath", -- The Primal Council
+			[187967] = "Sennarth", -- Sennarth, the Cold Breath
+			[189813] = "Dathea, Ascended",
+			[184986] = "Kurog Grimtotem",
+			[190245] = "Broodkeeper Diurna",
+			[189492] = "Raszageth the Storm-Eater",
 
 		-- Aberrus, the Shadowed Crucible
 
