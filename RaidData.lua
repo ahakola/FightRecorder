@@ -1562,6 +1562,14 @@ local BossAdds = {
 			[221863] = "Summoned Acolyte", -- Queen Ansurek (Phase 3)
 
 		-- Liberation of Undermine
+			[225804] = "Geargrinder Biker", -- Vexie and the Geargrinders
+			[230197] = "Amplifier", -- Rik Reverb (Neutral?)
+			[232599] = "Reel Assistant", -- The One-Armed Bandit (First one)
+			[228463] = "Reel Assistant", -- The One-Armed Bandit (Later spawns)
+			[233474] = "Gallagio Goon", -- Mug'Zee, Heads of Security
+			[230312] = "Volunteer Rocketeer", -- Mug'Zee, Heads of Security
+			[230316] = "Mk II Electro Shocker", -- Mug'Zee, Heads of Security
+			[237192] = "Giga-Juiced Technician", -- Chrome King Gallywix (Phase 1)
 
 		-- Manaforge Omega
 	},
@@ -2335,6 +2343,16 @@ local RaidBosses = {
 			[218370] = "Queen Ansurek",
 
 		-- Liberation of Undermine
+			[225821] = "The Geargrinder", -- Vexie and the Geargrinders ("Phase 1")
+			[225822] = "Vexie Fullthrottle", -- Vexie and the Geargrinders ("Phase 2")
+			[229181] = "Flarendo", -- Cauldron of Carnage
+			[229177] = "Torq", -- Cauldron of Carnage
+			[228648] = "Rik Reverb",
+			[230322] = "Stix Bunkjunker",
+			[230583] = "Sprocketmonger Lockenstock",
+			[228458] = "The One-Armed Bandit",
+			[229953] = "Mug'Zee", -- Mug'Zee, Heads of Security
+			[231075] = "Chrome King Gallywix",
 
 		-- Manaforge Omega
 	},
