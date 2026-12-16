@@ -1541,6 +1541,16 @@ local BossAdds = {
 			[202969] = "Empty Recollection", -- Scalecommander Sarkareth (Mythic)
 
 		-- Amirdrassil, the Dream's Hope
+			[211904] = "Tainted Treant", -- Gnarlroot
+			[208459] = "Fiery Treant", -- Larodar, Keeper of the Flame
+			--[208849] = "Charred Treant", -- Larodar, Keeper of the Flame (Friendly) ??? Do these have npcIds of their own, or do they use the 208459 ??
+			--[208850] = "Renewed Treant", -- Larodar, Keeper of the Flame (Friendly) ??? Do these have npcIds of their own, or do they use the 208459 ??
+			[208461] = "Scorching Roots", -- Larodar, Keeper of the Flame
+			--[209542] = "Charred Brambles", -- Larodar, Keeper of the Flame (Friendly) ??? Do these have npcIds of their own, or do they use the 208461 ??
+			[209800] = "Cycle Warden", -- Nymue, Weaver of the Cycle
+			[213143] = "Manifested Dream", -- Nymue, Weaver of the Cycle
+			[207796] = "Burning Colossus", -- Fyrakk the Blazing
+			[214012] = "Dark Colossus" -- Fyrakk the Blazing (Mythic)
 	},
 	TWW = {
 		-- Nerub-ar Palace
@@ -2294,6 +2304,17 @@ local RaidBosses = {
 			[201754] = "Scalecommander Sarkareth",
 
 		-- Amirdrassil, the Dream's Hope
+			[209333] = "Gnarlroot",
+			[200926] = "Igira the Cruel",
+			[208478] = "Volcoross",
+			[208363] = "Urctos", -- Council of Dreams
+			[208365] = "Aerwynn", -- Council of Dreams
+			[208367] = "Pip", -- Council of Dreams
+			[208445] = "Larodar, Keeper of the Flame",
+			[206172] = "Nymue", -- Nymue, Weaver of the Cycle
+			[200927] = "Smolderon",
+			[209090] = "Tindral Sageswift", -- Tindral Sageswift, Seer of the Flame
+			[204931] = "Fyrakk" -- Fyrakk the Blazing
 	},
 	TWW = {
 		-- Nerub-ar Palace
