@@ -1600,6 +1600,7 @@ local BossAdds = {
 			[250616] = "Dusk Crystal", -- Midnight Falls (Friendly)
 
 		-- Sporefall
+			[238699] = "Sporecap", -- Rotmire
 
 		-- The Tidebound Grotto
 
@@ -2413,6 +2414,7 @@ local RaidBosses = {
 			[257959] = "L'ura", -- Midnight Falls (There are 2 L'ura's in the Phase 3, maybe this is the 2nd one?)
 
 		-- Sporefall
+			[238693] = "Rotmire",
 
 		-- The Tidebound Grotto
 
