@@ -519,7 +519,6 @@ local RaidEncounterIDs = {
 			[1032] = "Theralion and Valiona",
 			[1028] = "Ascendant Council",
 			[1029] = "Cho'gall",
-			--[1082] = "Sinestra", -- What is this?
 			[1083] = "Sinestra"
 		},
 
@@ -996,7 +995,7 @@ local BossAdds = {
 
 		-- Magtheridon's Lair
 			--[[
-			[17256] = "Hellfire Channeler",
+			[17256] = "Hellfire Channeler", -- Magtheridon
 			]]--
 
 		-- Serpentshrine Cavern
@@ -1024,6 +1023,8 @@ local BossAdds = {
 			[21273] = "Phaseshift Bulwark", -- Kael'thas Sunstrider
 			[21274] = "Staff of Disintegration", -- Kael'thas Sunstrider
 			]]--
+
+		-- The Battle for Mount Hyjal
 
 		-- Black Temple
 			[22997] = "Flame of Azzinoth", -- Illidan Stormrage
@@ -1311,7 +1312,7 @@ local BossAdds = {
 			[114361] = "Hymdall", -- Odyn
 			[114709] = "Grimelord", -- Helya
 			[114809] = "Night Watch Mariner", -- Helya
-			[114900] = "Gripping Tentacle", -- Helya (Mythic)
+			[114900] = "Gripping Tentacle", -- Helya
 
 		-- The Nighthold
 			[104676] = "Waning Time Particle", -- Chronomatic Anomaly
@@ -1356,10 +1357,10 @@ local BossAdds = {
 			[137022] = "Chamber 02", -- MOTHER
 			[137023] = "Chamber 03", -- MOTHER
 			[133492] = "Corruption Corpuscle", -- Fetid Devourer
-			[134726] = "Projection of C'thun", -- Zek'voz, Herald of Nzoth
-			[135129] = "Projection of Yogg-Saron", -- Zek'voz, Herald of Nzoth
-			[135824] = "Nerubian Voidweaver", -- Zek'voz, Herald of Nzoth
-			[135888] = "Warped Projection", -- Zek'voz, Herald of Nzoth
+			[134726] = "Projection of C'thun", -- Zek'voz, Herald of N'Zoth
+			[135129] = "Projection of Yogg-Saron", -- Zek'voz, Herald of N'Zoth
+			[135824] = "Nerubian Voidweaver", -- Zek'voz, Herald of N'Zoth
+			[135888] = "Warped Projection", -- Zek'voz, Herald of N'Zoth
 			[135016] = "Plague Amalgam", -- Vectis
 			[139051] = "Nazmani Crusher", -- Zul, Reborn
 			[139057] = "Nazmani Bloodhexer", -- Zul, Reborn
@@ -1558,7 +1559,7 @@ local RaidBosses = {
 		-- Serpentshrine Cavern
 			[21216] = "Hydross the Unstable",
 			[21217] = "The Lurker Below",
-			[21215] = "Leotheras the Blind",
+			[21215] = "Leotheras the Blind", -- Leotheras the Blind
 			--[21875] = "Shadow of Leotheras", -- Leotheras the Blind (Phase 2)
 			[21214] = "Fathom-Lord Karathress",
 			[21213] = "Morogrim Tidewalker",
@@ -1659,7 +1660,7 @@ local RaidBosses = {
 			[33515] = "Auriaya",
 			[32845] = "Hodir",
 			[32865] = "Thorim",
-			[32906] = "Freya",
+			[32906] = "Freya", -- Freya
 			--[32913] = "Elder Ironbranch", -- Freya
 			--[32914] = "Elder Stonebark", -- Freya
 			--[32915] = "Elder Brightleaf", -- Freya
@@ -1696,8 +1697,8 @@ local RaidBosses = {
 				--[34458] = "Gorgrim Shadowcleave", -- Death Knight
 				--[34459] = "Erin Misthoof", -- Restoration Druid
 			-- Faction Champions END
-			[34496] = "Eydis Darkbane", -- Val'kyr Twins
-			[34497] = "Fjola Lightbane", -- Val'kyr Twins
+			[34496] = "Eydis Darkbane", -- Twin Val'kyr
+			[34497] = "Fjola Lightbane", -- Twin Val'kyr
 			[34564] = "Anub'arak",
 
 		-- Onyxia's Lair
@@ -1746,9 +1747,9 @@ local RaidBosses = {
 			[41376] = "Nefarian", -- Nefarian's End
 
 		-- Throne of the Four Winds
-			[45870] = "Anshal", -- Conclave of Wind
-			[45871] = "Nezir", -- Conclave of Wind
-			[45872] = "Rohash", -- Conclave of Wind
+			[45870] = "Anshal", -- The Conclave of Wind
+			[45871] = "Nezir", -- The Conclave of Wind
+			[45872] = "Rohash", -- The Conclave of Wind
 			[46753] = "Al'Akir",
 
 		-- The Bastion of Twilight
@@ -1847,8 +1848,8 @@ local RaidBosses = {
 			--[68079] = "Ro'shak", -- Iron Qon
 			--[68080] = "Quet'zal", -- Iron Qon
 			--[68081] = "Dam'ren", -- Iron Qon
-			[68904] = "Suen", -- Twin Consorts
-			[68905] = "Lu'lin", -- Twin Consorts
+			[68905] = "Lu'lin", -- Twin Empyreans
+			[68904] = "Suen", -- Twin Empyreans
 			[68397] = "Lei Shen",
 			[69473] = "Ra-den",
 
@@ -1938,13 +1939,13 @@ local RaidBosses = {
 	Legion = {
 		-- The Emerald Nightmare
 			[102672] = "Nythendra",
-			[105393] = "Il'gynoth", -- Il'gynoth, The Heart of Corruption
-			[105906] = "Eye of Il'gynoth", -- Il'gynoth, The Heart of Corruption
+			[105393] = "Il'gynoth", -- Il'gynoth, Heart of Corruption
+			[105906] = "Eye of Il'gynoth", -- Il'gynoth, Heart of Corruption
 			[106087] = "Elerethe Renferal",
 			[100497] = "Ursoc",
 			[102679] = "Ysondre", -- Dragons of Nightmare
+			[102683] = "Emeriss", -- Dragons of Nightmare (Mythic)
 			[102682] = "Lethon", -- Dragons of Nightmare
-			[102683] = "Emeriss", -- Dragons of Nightmare
 			[102681] = "Taerar", -- Dragons of Nightmare
 			[104636] = "Cenarius",
 			[103769] = "Xavius",
@@ -1963,9 +1964,9 @@ local RaidBosses = {
 			[104881] = "Spellblade Aluriel",
 			[103685] = "Tichondrius",
 			[101002] = "Krosus",
-			[104528] = "Arcanist Tel'arn", -- High Botanist Tel'arn
-			[109038] = "Solarist Tel'arn", -- High Botanist Tel'arn
+			[104528] = "High Botanist Tel'arn", -- High Botanist Tel'arn
 			[109041] = "Naturalist Tel'arn", -- High Botanist Tel'arn
+			[109038] = "Solarist Tel'arn", -- High Botanist Tel'arn
 			[109040] = "Arcanist Tel'arn", -- High Botanist Tel'arn (Mythic)
 			[103758] = "Star Augur Etraeus",
 			[106643] = "Elisande", -- Grand Magistrix Elisande
@@ -2011,9 +2012,9 @@ local RaidBosses = {
 			[137119] = "Taloc",
 			[135452] = "MOTHER",
 			[133298] = "Fetid Devourer",
-			[134445] = "Zek'voz",
+			[134445] = "Zek'voz", -- Zek'voz, Herald of N'Zoth
 			[134442] = "Vectis",
-			[138967] = "Zul",
+			[138967] = "Zul", -- Zul, Reborn
 			[134546] = "Mythrax the Unraveler",
 			[132998] = "G'huun",
 
@@ -2370,7 +2371,7 @@ local orderTable = {
 				[716] = 8, -- "Ouro"
 				[717] = 9, -- "C'thun"
 
-			-- Blackrock Depths (WoW 20th Anniversary Update)
+			-- Blackrock Depths (WoW 20th Anniversary Update, limited time event during TWW)
 				[3042] = 1, -- Lord Roccor
 				[3044] = 2, -- Bael'Gar
 				[3043] = 3, -- Lord Incendius
