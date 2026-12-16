@@ -1618,6 +1618,9 @@ local BossAdds = {
 			[269200] = "Weakened Doomscale", -- Ula'tek
 
 		-- The Unbinding of Kith'ix
+			[268190] = "Venomous Hulk", -- Kith'ix
+			[268192] = "Voidweaver", -- Kith'ix
+			[268201] = "Mindstinger Egg", -- Kith'ix
 	}
 }
 for _, v in pairs(BossAdds) do
@@ -2447,6 +2450,7 @@ local RaidBosses = {
 			[268956] = "Ula'tek",
 
 		-- The Unbinding of Kith'ix
+			[267861] = "Kith'ix",
 	}
 }
 for _, v in pairs(RaidBosses) do
