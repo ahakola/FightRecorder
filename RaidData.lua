@@ -26,18 +26,18 @@ end
 	[expansionTier] = string
 ----------------------------------------------------------------------------]]--
 local expansionTierNames = {
-	"CLASSIC",	-- 1
-	"TBC",		-- 2
-	"WRATH",	-- 3
-	"CATA",		-- 4
-	"MOP",		-- 5
-	"WOD",		-- 6
-	"LEGION",	-- 7
-	"BFA",		-- 8
-	"SL",		-- 9
-	"DF",		-- 10
-	"TWW",		-- 11
-	"MIDNIGHT",	-- 12
+	"Classic",	-- 1	(2004-2006)
+	"TBC",		-- 2	(2007-2008)
+	"Wrath",	-- 3	(2008-2010)
+	"Cata",		-- 4	(2010-2011)
+	"MoP",		-- 5	(2012-2013)
+	"WoD",		-- 6	(2014-2015)
+	"Legion",	-- 7	(2016-2017)
+	"BfA",		-- 8	(2018-2020)
+	"SL",		-- 9	(2020-2022)
+	"DF",		-- 10	(2022-2023)
+	"TWW",		-- 11	(2024-2025)
+	"Midnight",	-- 12	(2026-2027)
 }
 ns.expansionTierNames = expansionTierNames
 

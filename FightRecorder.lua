@@ -258,12 +258,14 @@ local colorTable = { -- "Borrowed" from LibGraph
 	{0.1, 0.9, 0.5}
 }
 ]]--
+--[[
 local difficultyTable = {
 	[DifficultyUtil.ID.PrimaryRaidNormal] = PLAYER_DIFFICULTY1, -- 14
 	[DifficultyUtil.ID.PrimaryRaidHeroic] = PLAYER_DIFFICULTY2, -- 15
 	[DifficultyUtil.ID.PrimaryRaidMythic] = PLAYER_DIFFICULTY6, -- 16
 	[DifficultyUtil.ID.RaidTimewalker] = PLAYER_DIFFICULTY_TIMEWALKER -- 33
 }
+]]--
 
 -- "Import" stuff from RaidData.lua so I don't have to keep typing 'ns' all the time
 local expansionTierNames = ns.expansionTierNames
@@ -530,8 +532,13 @@ local function _UpdateTree(inputData)
 				tree[i].children[e].children[d] = {}
 				if not tree[i].children[e].children[d].value then tree[i].children[e].children[d].value = difficultyID end
 				if not tree[i].children[e].children[d].text then
+					--[[
 					tree[i].children[e].children[d].text = (GetDifficultyInfo(difficultyID))
 						or difficultyTable[difficultyID]
+						or "Unknown Difficulty"
+					]]--
+					tree[i].children[e].children[d].text = DifficultyUtil.DifficultyNames[difficultyID]
+						or (GetDifficultyInfo(difficultyID))
 						or "Unknown Difficulty"
 				end
 
@@ -610,10 +617,10 @@ local function _UpdateTree(inputData)
 
 	local gameVersion = math.floor(select(4, GetBuildInfo()) / 10000) or EJ_GetNumTiers() -- !!! EJ_GetNumTiers returns +1 for some reason in DF PTR on pre-release?
 	for i = 1, gameVersion do
-		--Debug(">", i, expansions[i] and expansions[i] or "n/a", expansionTierNames[x])
+		--Debug(">", i, expansions[i] and expansions[i] or "n/a", string.upper(expansionTierNames[x]))
 		if expansions[i] then
 			local orderId = i
-			local xpackTier = expansionTierNames[i]
+			local xpackTier = string.upper(expansionTierNames[i])
 			if xpackTier then
 				_addSeparator(orderId, xpackTier)
 			else
@@ -2295,7 +2302,8 @@ function f:ProcessData()
 
 	Frame:SetStatusText(string.format("%s on %s %s (%d player) (%02d:%02d.%02d) - %s",
 		info.endStatus == 1 and "Kill" or "Wipe",
-		GetDifficultyInfo(info.difficultyID) or difficultyTable[info.difficultyID] or "unknown difficulty",
+		--GetDifficultyInfo(info.difficultyID) or difficultyTable[info.difficultyID] or "unknown difficulty",
+		DifficultyUtil.DifficultyNames[info.difficultyID] or GetDifficultyInfo(info.difficultyID) or "unknown difficulty",
 		info.encounterName,
 		info.raidSize,
 		math.floor(info.timer/60),
