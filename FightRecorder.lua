@@ -47,18 +47,27 @@ local ignoredInstaces = {
 	[959] = true, -- Invasion Points (Legion)
 }
 local raidDifficulties = {
-	DifficultyUtil.ID.Raid10Normal, -- 3
-	DifficultyUtil.ID.Raid25Normal, -- 4
-	DifficultyUtil.ID.Raid10Heroic, -- 5
-	DifficultyUtil.ID.Raid25Heroic, -- 6
-	DifficultyUtil.ID.RaidLFR, -- 7
-	DifficultyUtil.ID.Raid40, -- 9
-	DifficultyUtil.ID.PrimaryRaidNormal, -- 14
-	DifficultyUtil.ID.PrimaryRaidHeroic, -- 15
+	-- Mythic
+	DifficultyUtil.ID.RaidMythicFlexible, -- 233
 	DifficultyUtil.ID.PrimaryRaidMythic, -- 16
-	DifficultyUtil.ID.PrimaryRaidLFR, -- 17
+	-- Heroic
+	DifficultyUtil.ID.PrimaryRaidHeroic, -- 15
+	DifficultyUtil.ID.Raid25Heroic, -- 6
+	DifficultyUtil.ID.Raid10Heroic, -- 5
+	-- Normal
+	DifficultyUtil.ID.PrimaryRaidNormal, -- 14
+	DifficultyUtil.ID.Raid25Normal, -- 4
+	DifficultyUtil.ID.Raid10Normal, -- 3
+	-- Classic
+	DifficultyUtil.ID.Raid40, -- 9
+	DifficultyUtil.ID.RaidClassic20Normal, -- 242
+	DifficultyUtil.ID.RaidClassic10Normal, -- 243
+	-- Timewalking, LFR and others
 	DifficultyUtil.ID.RaidTimewalker, -- 33
-	DifficultyUtil.ID.RaidStory -- 220
+	DifficultyUtil.ID.PrimaryRaidLFR, -- 17
+	DifficultyUtil.ID.RaidLFR, -- 7
+	DifficultyUtil.ID.RaidStory, -- 220
+	DifficultyUtil.ID.RaidWorld, -- 250
 }
 
 

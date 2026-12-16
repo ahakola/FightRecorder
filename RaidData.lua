@@ -52,6 +52,7 @@ ns.expansionTierNames = expansionTierNames
 local recordThis = {
 	-- https://www.townlong-yak.com/framexml/10.2.0/DifficultyUtil.lua
 	-- https://www.townlong-yak.com/framexml/live/Blizzard_FrameXMLUtil/DifficultyUtil.lua
+	-- https://www.townlong-yak.com/framexml/live/Blizzard_FrameXMLUtil/DifficultyUtil_Base.lua
 	[DifficultyUtil.ID.DungeonNormal] = false,
 	[DifficultyUtil.ID.DungeonHeroic] = false,
 	[DifficultyUtil.ID.Raid10Normal] = true,
@@ -69,6 +70,11 @@ local recordThis = {
 	[DifficultyUtil.ID.DungeonTimewalker] = false,
 	[DifficultyUtil.ID.RaidTimewalker] = true,
 	[DifficultyUtil.ID.RaidStory] = true,
+	[DifficultyUtil.ID.RaidMythicFlexible] = true,
+	[DifficultyUtil.ID.RaidClassic20Normal] = true,
+	[DifficultyUtil.ID.RaidClassic10Normal] = true,
+	[DifficultyUtil.ID.RaidWorld] = true,
+
 }
 ns.recordThis = recordThis
 
