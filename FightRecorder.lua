@@ -2573,7 +2573,7 @@ SLASH_FIGHTRECORDER1 = "/frec"
 
 StaticPopupDialogs["FREC_DEBUG"] = {
 	text = "Detected expansion version: " .. WrapTextInColorCode(math.floor(select(4, GetBuildInfo()) / 10000), "ffffcc00") .. "\n"
-		.. WrapTextInColorCode("Encounter Journal", "ffcccccc") .. " unknown entries: " .. WrapTextInColorCode("%d", "ffffcc00") .. "\n"
+		.. WrapTextInColorCode("Encounter Journal", "ffcccccc") .. " unknown entries: " .. WrapTextInColorCode("%s", "ffffcc00") .. "\n"
 		.. WrapTextInColorCode("bossDB", "ffcccccc") .. " unknown entries: " .. WrapTextInColorCode("%d", "ffffcc00") .. "\n\n"
 		.. "Copy&paste the debug text from the editbox below, even if the editbox looks empty:\n\n"
 		.. "(Use " .. WrapTextInColorCode("Ctrl+A", "ffffcc00") .. " to select text, " .. WrapTextInColorCode("Ctrl+C", "ffffcc00") .. " to copy text)",
@@ -2664,8 +2664,8 @@ local SlashHandlers = {
 		Print("Exporting collected data:")
 
 		-- Check EJ for new instances and encounters and export them and bossDB
-		local encounterList, instanceExpansionOrder, instanceOrder, encounterOrder = "", "", "", ""
-		local numInstances, newInstances, newEntries = 0, 0, 0
+		local encounterList, npcList, instanceExpansionOrder, instanceOrder, encounterOrder = "", "", "", "", ""
+		local numInstances, newNPCs, newInstances, newEntries = 0, 0, 0, 0
 
 		local tiers = EJ_GetNumTiers()
 		for i = 1, tiers do
@@ -2688,6 +2688,7 @@ local SlashHandlers = {
 						tierAdded = true
 						-- Format --
 						encounterList = ("%s\t-- %s\n"):format(encounterList, expansionTierNames[i] or i)
+						npcList = ("%s\t-- %s\n"):format(npcList, expansionTierNames[i] or i)
 						instanceExpansionOrder = ("%s\n\t\t-- %s\n"):format(instanceExpansionOrder, expansionTierNames[i] or i)
 						instanceOrder = ("%s\n\t\t-- %s\n"):format(instanceOrder, expansionTierNames[i] or i)
 						encounterOrder = ("%s\t\t-- %s\n"):format(encounterOrder, expansionTierNames[i] or i)
@@ -2695,21 +2696,23 @@ local SlashHandlers = {
 					end
 
 					EJ_SelectInstance(instanceID)
+					local instanceName = EJ_GetInstanceInfo()
+
 					-- Set Maximum difficulty to get also Heroic only bosses
 					local difficultyID = EJ_GetDifficulty()
 					for j = 1, #raidDifficulties do
 						local isValid = EJ_IsValidInstanceDifficulty(raidDifficulties[j])
 						if isValid then
-							--Debug("isValid", j, raidDifficulties[j])
+							--Debug("isValid", instanceName, raidDifficulties[j], DifficultyUtil.DifficultyNames[raidDifficulties[j]])
 							difficultyID = raidDifficulties[j]
 							break
 						end
 					end
 					EJ_SetDifficulty(difficultyID)
 
-					local instanceName = EJ_GetInstanceInfo()
 					-- Format --
 					encounterList = ("%s\t\t-- %s\n\t\t[%d] = {\n"):format(encounterList, instanceName, instanceID)
+					npcList = ("%s\t\t-- %s\n"):format(npcList, instanceName)
 					instanceExpansionOrder = ("%s\t\t\t[%d] = %d, -- %s\n"):format(instanceExpansionOrder, instanceID, i, instanceName)
 					instanceOrder = ("%s\t\t\t[%d] = %d, -- %s\n"):format(instanceOrder, instanceID, orderIndex, instanceName)
 					encounterOrder = ("%s\t\t\t-- %s\n"):format(encounterOrder, instanceName)
@@ -2725,6 +2728,43 @@ local SlashHandlers = {
 							encounterList = ("%s\t\t\t[%d] = \"%s\",\n"):format(encounterList, encounterId, bossName)
 							encounterOrder = ("%s\t\t\t\t[%d] = %d, -- %s\n"):format(encounterOrder, encounterId, EJIndex, bossName)
 							------------
+
+							--[[
+								Get NPC names from EncounterJournal.
+
+								This gets you 90% there: All you have to do is
+								get the proper npcIds, separate bosses from boss
+								adds, check that the boss names are correct and
+								discard the trivial boss adds that don't even
+								get Bossframe of their own.
+							]]--
+							-- https://www.townlong-yak.com/framexml/8.1.5/Blizzard_EncounterJournal/Blizzard_EncounterJournal.lua#4
+							-- MAX_CREATURES_PER_ENCOUNTER = 9
+							local singleBossSameNameEncounter = true
+							local singleLine, multiLine = "", ""
+							for modelSlot = 1, 9 do
+								local encounterCreatureId, npcName = EJ_GetCreatureInfo(modelSlot, bossId)
+
+								if encounterCreatureId then
+									newNPCs = newNPCs + 1
+
+									-- Format --
+									--npcList = ("%s\t\t\t--[npcId missing] = \"%s\", -- %s\n"):format(npcList, npcName, bossName)
+									singleLine = ("\t\t\t--[npcId missing] = \"%s\",\n"):format(npcName)
+									multiLine = ("%s\t\t\t--[npcId missing] = \"%s\", -- %s\n"):format(multiLine, npcName, bossName)
+									------------
+
+									if modelSlot > 1 then
+										singleBossSameNameEncounter = false
+									end
+								end
+							end
+
+							if singleBossSameNameEncounter then -- Remove comment if the bossName and npcName were indentical
+								npcList = npcList .. singleLine
+							else
+								npcList = npcList .. multiLine
+							end
 						end
 
 						EJIndex = EJIndex + 1
@@ -2733,11 +2773,13 @@ local SlashHandlers = {
 						if encounterId and not bossName then -- Remove last comma from the last boss of the instance
 							--encounterList = string.sub(encounterList, 1, ( #encounterList - 2 )) .. "\n" -- Works
 							encounterList = encounterList:sub(1, -3) .. "\n" -- Shorter
+							npcList = npcList:sub(1, -3) .. "\n" -- Shorter
 						end
 					end
 
 					-- Format --
 					encounterList = ("%s\t\t},\n\n"):format(encounterList)
+					npcList = ("%s\n"):format(npcList)
 					encounterOrder = ("%s\n"):format(encounterOrder)
 					------------
 
@@ -2765,7 +2807,7 @@ local SlashHandlers = {
 
 		local line = "No new instances found!"
 		if newInstances > 0 or newEntries > 0 then
-			line = "RaidEncounterIDs:\n" .. encounterList .. "\norderTable:\n- instanceExpansionOrder:" .. instanceExpansionOrder .. "\n- instanceOrder:" .. instanceOrder .. "\n- encounterOrder:\n" .. encounterOrder
+			line = "RaidEncounterIDs:\n" .. encounterList .. "\nNPCIDs:\n" .. npcList .. "\norderTable:\n- instanceExpansionOrder:" .. instanceExpansionOrder .. "\n- instanceOrder:" .. instanceOrder .. "\n- encounterOrder:\n" .. encounterOrder
  			Print("- Found %d new instances from EJ.", newInstances)
 		end
 		line = line .. "\n\n"
@@ -2782,7 +2824,7 @@ local SlashHandlers = {
 		end
 
 		--Debug("- Populate -> EJ: %d / %d, bossDB: %d", newEntries, newInstances, dbCount)
-		local dialog = StaticPopup_Show("FREC_DEBUG", newEntries, dbCount, line) -- Send to dialog for easy copy&paste for end user
+		local dialog = StaticPopup_Show("FREC_DEBUG", newEntries .. "+" .. newNPCs, dbCount, line) -- Send to dialog for easy copy&paste for end user
 		if dialog then
  			--dialog.data = line
  		end
