@@ -987,10 +987,10 @@ local BossAdds = {
 
 		-- Gruul's Lair
 			--[[
-			[18832] = "Krosh Firehand", -- High King Maulgar
-			[18834] = "Olm the Summoner", -- High King Maulgar
 			[18835] = "Kiggler the Crazed", -- High King Maulgar
 			[18836] = "Blindeye the Seer", -- High King Maulgar
+			[18834] = "Olm the Summoner", -- High King Maulgar
+			[18832] = "Krosh Firehand", -- High King Maulgar
 			]]--
 
 		-- Magtheridon's Lair
@@ -1000,9 +1000,9 @@ local BossAdds = {
 
 		-- Serpentshrine Cavern
 			--[[
-			[21964] = "Fathom-Guard Caribdis", -- Fathom-Lord Karathress
-			[21965] = "Fathom-Guard Tidalvess", -- Fathom-Lord Karathress
 			[21966] = "Fathom-Guard Sharkkis", -- Fathom-Lord Karathress
+			[21965] = "Fathom-Guard Tidalvess", -- Fathom-Lord Karathress
+			[21964] = "Fathom-Guard Caribdis", -- Fathom-Lord Karathress
 			[21958] = "Enchanted Elemental", -- Lady Vashj
 			[22009] = "Tainted Elemental", -- Lady Vashj
 			[22055] = "Coilfang Elite", -- Lady Vashj
@@ -1011,10 +1011,10 @@ local BossAdds = {
 
 		-- The Eye
 			--[[
+			[20064] = "Thaladred the Darkener", -- Kael'thas Sunstrider
 			[20060] = "Lord Sanguinar", -- Kael'thas Sunstrider
 			[20062] = "Grand Astromancer Capernian", -- Kael'thas Sunstrider
 			[20063] = "Master Engineer Telonicus", -- Kael'thas Sunstrider
-			[20064] = "Thaladred the Darkener", -- Kael'thas Sunstrider
 			[21268] = "Netherstrand Longbow", -- Kael'thas Sunstrider
 			[21269] = "Devastation", -- Kael'thas Sunstrider
 			[21270] = "Cosmic Infuser", -- Kael'thas Sunstrider
@@ -1216,8 +1216,8 @@ local BossAdds = {
 			[69374] = "War-God Jalak", -- Horridon
 			[69480] = "Blessed Loa Spirit", -- Council of Elders
 			[70212] = "Flaming Head", -- Megaera
-			[70235] = "Frozen Head", -- Megaera
 			[70247] = "Venomous Head", -- Megaera
+			[70235] = "Frozen Head", -- Megaera
 			[70248] = "Arcane Head", -- Megaera
 			[68079] = "Ro'shak", -- Iron Qon
 			[68080] = "Quet'zal", -- Iron Qon
@@ -1258,12 +1258,12 @@ local BossAdds = {
 			[78549] = "Gorian Reaver", -- Imperator Mar'gok
 
 		-- Blackrock Foundry
-			[76874] = "Dreadwing", -- Beastlord Darmac
 			[76884] = "Cruelfang", -- Beastlord Darmac
+			[76874] = "Dreadwing", -- Beastlord Darmac
 			[76945] = "Ironcrusher", -- Beastlord Darmac
 			[76946] = "Faultline", -- Beastlord Darmac (Mythic)
-			[76794] = "Cinder Wolf", -- Flamebender Ka'graz
 			[77337] = "Aknor Steelbringer", -- Flamebender Ka'graz
+			[76794] = "Cinder Wolf", -- Flamebender Ka'graz
 			[77487] = "Grom'kar Firemender", -- Operator Thogar
 			[78981] = "Iron Gunnery Sergeant", -- Operator Thogar
 			[77342] = "Siegemaker", -- Blackhand
@@ -1298,8 +1298,8 @@ local BossAdds = {
 	},
 	Legion = {
 		-- The Emerald Nightmare
-			[105304] = "Dominator Tentacle", -- Il'gynoth
-			[105591] = "Nightmare Horror", -- Il'gynoth
+			[105591] = "Nightmare Horror", -- Il'gynoth, Heart of Corruption
+			[105304] = "Dominator Tentacle", -- Il'gynoth, Heart of Corruption
 			[105468] = "Nightmare Ancient", -- Cenarius
 			[105494] = "Rotten Drake", -- Cenarius
 			[106482] = "Malfurion Stormrage", -- Cenarius
@@ -1416,13 +1416,13 @@ local BossAdds = {
 			[156650] = "Dark Manifestation", -- Maut
 			[157255] = "Aqir Ravager", -- The Hivemind
 			[157229] = "Living Miasma", -- Shad'har the Insatiable
-			[157612] = "Eye of Drest'agath", -- Drest'agath
 			[157614] = "Tentacle of Drest'agath", -- Drest'agath
 			[157613] = "Maw of Drest'agath", -- Drest'agath
+			[157612] = "Eye of Drest'agath", -- Drest'agath
 			[158343] = "Organ of Corruption", -- Il'gynoth, Corruption Reborn
 			[157467] = "Void Ascendant", -- Vexiona
-			[157366] = "Void Hunter", -- Ra-den the Despoiled (Void-Phase)
 			[157365] = "Crackling Stalker", -- Ra-den the Despoiled (Vita-Phase)
+			[157366] = "Void Hunter", -- Ra-den the Despoiled (Void-Phase)
 			[157442] = "Gaze of Madness", -- Carapace of N'Zoth (Heroic)
 			[158376] = "Psychus", -- N'Zoth the Corruptor (Phase 1-2)
 			[158367] = "Basher Tentacle", -- N'Zoth the Corruptor (Phase 2)
@@ -1519,8 +1519,8 @@ local RaidBosses = {
 			[15510] = "Fankriss the Unyielding",
 			[15299] = "Viscidus",
 			[15509] = "Princess Huhuran",
-			[15275] = "Emperor Vek'nilash", -- Twin Emperors
 			[15276] = "Emperor Vek'lor", -- Twin Emperors
+			[15275] = "Emperor Vek'nilash", -- Twin Emperors
 			[15517] = "Ouro",
 			[15589] = "Eye of C'Thun", -- C'thun (Phase 1)
 			[15727] = "C'Thun", -- C'thun (Phase 2)
@@ -1600,9 +1600,8 @@ local RaidBosses = {
 			[24892] = "Sathrovarr the Corruptor", -- Kalecgos
 			[24882] = "Brutallus",
 			[25038] = "Felmyst",
-			[25165] = "Lady Sacrolash", -- Eredar Twins
 			[25166] = "Grand Warlock Alythess", -- Eredar Twins
-			--[25741] = "M'uru", -- M'uru P1
+			[25165] = "Lady Sacrolash", -- Eredar Twins
 			--[25741] = "M'uru", -- M'uru (Phase 1)
 			[25840] = "Entropius", -- M'uru (Phase 2)
 			[25315] = "Kil'jaeden"
@@ -1615,10 +1614,10 @@ local RaidBosses = {
 			[38433] = "Toravon the Ice Watcher",
 
 		-- The Obsidian Sanctum
-			[28860] = "Sartharion",
-			[30449] = "Vesperon",
-			[30451] = "Shadron",
-			[30452] = "Tenebron",
+			[28860] = "Sartharion", -- Sartharion
+			[30452] = "Tenebron", -- Sartharion
+			[30451] = "Shadron", -- Sartharion
+			[30449] = "Vesperon", -- Sartharion
 
 		-- Naxxramas
 			[15956] = "Anub'Rekhan",
@@ -1629,10 +1628,10 @@ local RaidBosses = {
 			[16011] = "Loatheb",
 			[16061] = "Instructor Razuvious",
 			[16060] = "Gothik the Harvester",
-			[16063] = "Sir Zeliek", -- The Four Horsemen
+			[30549] = "Baron Rivendare", -- The Four Horsemen
 			[16064] = "Thane Korth'azz", -- The Four Horsemen
 			[16065] = "Lady Blaumeux", -- The Four Horsemen
-			[30549] = "Baron Rivendare", -- The Four Horsemen
+			[16063] = "Sir Zeliek", -- The Four Horsemen
 			[16028] = "Patchwerk",
 			[15931] = "Grobbulus",
 			[15932] = "Gluth",
@@ -1651,9 +1650,9 @@ local RaidBosses = {
 			[33186] = "Razorscale",
 			[33293] = "XT-002 Deconstructor",
 			--[33329] = "Heart of the Deconstructor", -- XT-002 Deconstructor
-			[32857] = "Stormcaller Brundir", -- The Assembly of Iron
 			[32867] = "Steelbreaker", -- The Assembly of Iron
 			[32927] = "Runemaster Molgeim", -- The Assembly of Iron
+			[32857] = "Stormcaller Brundir", -- The Assembly of Iron
 			[32930] = "Kologarn",
 			--[32933] = "Left Arm", -- Kologarn
 			--[32934] = "Right Arm", -- Kologarn
@@ -1661,9 +1660,9 @@ local RaidBosses = {
 			[32845] = "Hodir",
 			[32865] = "Thorim",
 			[32906] = "Freya", -- Freya
+			--[32915] = "Elder Brightleaf", -- Freya
 			--[32913] = "Elder Ironbranch", -- Freya
 			--[32914] = "Elder Stonebark", -- Freya
-			--[32915] = "Elder Brightleaf", -- Freya
 			--[33350] = "Mimiron",
 			[33432] = "Leviathan Mk II", -- Mimiron (Phase 1/4)
 			[33651] = "VX-001", -- Mimiron (Phase 2/4)
@@ -1735,8 +1734,8 @@ local RaidBosses = {
 			[55869] = "Alizabal",
 
 		-- Blackwing Descent
-			[42166] = "Arcanotron", -- Omnotron Defense System
 			[42178] = "Magmatron", -- Omnotron Defense System
+			[42166] = "Arcanotron", -- Omnotron Defense System
 			[42179] = "Electron", -- Omnotron Defense System
 			[42180] = "Toxitron", -- Omnotron Defense System
 			[41570] = "Magmaw",
@@ -1754,9 +1753,8 @@ local RaidBosses = {
 
 		-- The Bastion of Twilight
 			[44600] = "Halfus Wyrmbreaker",
-			[45992] = "Valiona", -- Theralion and Valiona
 			[45993] = "Theralion", -- Theralion and Valiona
-			[43686] = "Ignacious", -- Ascendant Council
+			[45992] = "Valiona", -- Theralion and Valiona
 			[43687] = "Feludius", -- Ascendant Council (Phase 1)
 			[43686] = "Ignacious", -- Ascendant Council (Phase 1)
 			[43688] = "Arion", -- Ascendant Council (Phase 2)
@@ -1795,21 +1793,21 @@ local RaidBosses = {
 	},
 	MoP = {
 		-- Mogu'shan Vaults
-			[59915] = "Jasper Guardian", -- The Stone Guard
-			[60043] = "Jade Guardian", -- The Stone Guard
 			[60047] = "Amethyst Guardian", -- The Stone Guard
 			[60051] = "Cobalt Guardian", -- The Stone Guard
+			[60043] = "Jade Guardian", -- The Stone Guard
+			[59915] = "Jasper Guardian", -- The Stone Guard
 			[60009] = "Feng the Accursed",
 			[60143] = "Gara'jal the Spiritbinder",
+			[60708] = "Meng the Demented", -- The Spirit Kings
 			[60709] = "Qiang the Merciless", -- The Spirit Kings
 			[60710] = "Subetai the Swift", -- The Spirit Kings
 			[60701] = "Zian of the Endless Shadow", -- The Spirit Kings
-			[60708] = "Meng the Demented", -- The Spirit Kings
 			[60410] = "Elegon",
 			-- These didn't get recorded for some reason?
 			-- Adding them here anyway since they get real Boss-unitframes
-			[60399] = "Qin-xi", -- Will of the Emperor
 			[60400] = "Jan-xi", -- Will of the Emperor
+			[60399] = "Qin-xi", -- Will of the Emperor
 
 		-- Heart of Fear
 			[62980] = "Imperial Vizier Zor'lok",
@@ -1830,15 +1828,15 @@ local RaidBosses = {
 		-- Throne of Thunder
 			[69465] = "Jin'rokh the Breaker",
 			[68476] = "Horridon",
+			[69134] = "Kazra'jin", -- Council of Elders
 			[69078] = "Sul the Sandcrawler", -- Council of Elders
 			[69131] = "Frost King Malakk", -- Council of Elders
 			[69132] = "High Priestess Mar'li", -- Council of Elders
-			[69134] = "Kazra'jin", -- Council of Elders
 			[67977] = "Tortos",
 			[68065] = "Megaera",
 			--[70212] = "Flaming Head", -- Megaera
-			--[70235] = "Frozen Head", -- Megaera
 			--[70247] = "Venomous Head", -- Megaera
+			--[70235] = "Frozen Head", -- Megaera
 			--[70248] = "Arcane Head", -- Megaera
 			[69712] = "Ji-Kun",
 			[68036] = "Durumu the Forgotten",
@@ -1862,8 +1860,8 @@ local RaidBosses = {
 			[71734] = "Sha of Pride",
 			[72249] = "Galakras",
 			[71466] = "Iron Juggernaut",
-			[71858] = "Wavebinder Kardris", -- Kor'kron Dark Shaman
 			[71859] = "Earthbreaker Haromm", -- Kor'kron Dark Shaman
+			[71858] = "Wavebinder Kardris", -- Kor'kron Dark Shaman
 			[71515] = "General Nazgrim",
 			[71454] = "Malkorok",
 			[71512] = "Mantid Spoils", -- Spoils of Pandaria
@@ -1891,40 +1889,38 @@ local RaidBosses = {
 			[80551] = "Shard of Tectus", -- Tectus, The Living Mountain
 			[80557] = "Mote of Tectus", -- Tectus, The Living Mountain
 			[78491] = "Brackenspore",
-			[78237] = "Phemos", -- Twin Ogron
 			[78238] = "Pol", -- Twin Ogron
+			[78237] = "Phemos", -- Twin Ogron
 			[79015] = "Ko'ragh",
 			[77428] = "Imperator Mar'gok",
 			[78623] = "Cho'gall", -- Imperator Mar'gok (Mythic)
 
 		-- Blackrock Foundry
 			[77182] = "Oregorger", -- Oregorger the Devourer
-			[76973] = "Hans'gar", -- Hans'gar & Franzok
 			[76974] = "Franzok", -- Hans'gar & Franzok
+			[76973] = "Hans'gar", -- Hans'gar & Franzok
 			[76865] = "Beastlord Darmac",
 			[76877] = "Gruul",
 			[76814] = "Flamebender Ka'graz",
 			[76906] = "Operator Thogar",
-			[76806] = "Heart of the Mountain", -- Blast Furnace P3
-			[76808] = "Heat Regulator", -- Blast Furnace P1
 			[76809] = "Foreman Feldspar", -- Blast Furnace
 			[76808] = "Heat Regulator", -- Blast Furnace (Phase 1)
 			[76815] = "Primal Elementalist", -- Blast Furnace (Phase 2)
 			[76806] = "Heart of the Mountain", -- Blast Furnace (Phase 3)
 			[77692] = "Kromog", -- Kromog, Legend of the Mountain
+			[77557] = "Admiral Gar'an", -- The Iron Maidens
 			[77231] = "Enforcer Sorka", -- The Iron Maidens
 			[77477] = "Marak the Blooded", -- The Iron Maidens
-			[77557] = "Admiral Gar'an", -- The Iron Maidens
 			[77325] = "Blackhand",
 
 		-- Hellfire Citadel
-			[90019] = "Reinforced Hellfire Door", -- Hellfire Assault
 			[93023] = "Siegemaster Mar'tak", -- Hellfire Assault
+			[90019] = "Reinforced Hellfire Door", -- Hellfire Assault
 			[90284] = "Iron Reaver",
 			[90435] = "Kormrok",
+			[92146] = "Gurtogg Bloodboil", -- Hellfire High Council
 			[92142] = "Blademaster Jubei'thos", -- Hellfire High Council
 			[92144] = "Dia Darkwhisper", -- Hellfire High Council
-			[92146] = "Gurtogg Bloodboil", -- Hellfire High Council
 			[90378] = "Kilrogg Deadeye",
 			[90199] = "Gorefiend",
 			[90316] = "Shadow-Lord Iskar",
@@ -1977,9 +1973,9 @@ local RaidBosses = {
 			[116689] = "Atrigan", -- Demonic Inquisition
 			[116691] = "Belac", -- Demonic Inquisition
 			[116407] = "Harjatan",
-			[118518] = "Priestess Lunaspyre", -- Sisters of the Moon
 			[118523] = "Huntress Kasparian", -- Sisters of the Moon
 			[118374] = "Captain Yathae Moonstrike", -- Sisters of the Moon
+			[118518] = "Priestess Lunaspyre", -- Sisters of the Moon
 			[115767] = "Mistress Sassz'ine",
 			[118460] = "Engine of Souls", -- The Desolate Host (Corporeal Realm)
 			[118462] = "Soul Queen Dejahna", -- The Desolate Host (Spirit Realm)
@@ -2037,8 +2033,8 @@ local RaidBosses = {
 			[146409] = "Lady Jaina Proudmoore",
 
 		-- Crucible of Storms
-			[144754] = "Fa'thuul the Feared", -- The Restless Cabal
 			[144755] = "Zaxasj the Speaker", -- The Restless Cabal
+			[144754] = "Fa'thuul the Feared", -- The Restless Cabal
 			[145371] = "Uu'nat", -- Uu'nat, Harbinger of the Void
 
 		-- The Eternal Palace
@@ -2047,8 +2043,8 @@ local RaidBosses = {
 			[152364] = "Radiance of Azshara",
 			[152236] = "Lady Ashvane",
 			[152128] = "Orgozoa",
-			[152852] = "Pashmar the Fanatical", -- The Queen's Court
 			[152853] = "Silivaz the Zealous", -- The Queen's Court
+			[152852] = "Pashmar the Fanatical", -- The Queen's Court
 			[150859] = "Za'qul", -- Za'qul, Harbinger of Ny'alotha
 			[152910] = "Queen Azshara",
 
