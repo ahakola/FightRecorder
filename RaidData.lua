@@ -962,6 +962,36 @@ end
 	List of unique boss adds with matching name.
 ----------------------------------------------------------------------------]]--
 local BossAdds = {
+	Classic = {
+		-- Molten Core
+		--[[
+			--[11662] = "Flamewaker Priest", -- Sulfuron Harbinger
+			--[11663] = "Flamewaker Healer", -- Majordomo Executus
+			--[11664] = "Flamewaker Elite", -- Majordomo Executus
+		]]--
+
+		-- Blackwing Lair
+
+		-- Ruins of Ahn'Qiraj
+
+		-- Temple of Ahn'Qiraj
+		--[[
+			--[15984] = "Sartura's Royal Guard", -- Battleguard Sartura
+		]]--
+
+		-- Blackrock Depths (WoW 20th Anniversary Update, limited time event during TWW)
+			[229444] = "Son of Roccor", -- Lord Roccor
+			--[229443] = "Greater Obsidian Elemental", -- Lord Roccor (Seems like this one doesn't get Bossframe ever, because there are so many adds already getting one)
+			[229442] = "Obsidian Elemental", -- Lord Roccor
+			[229441] = "Lesser Obsidian Elemental", -- Lord Roccor
+			[229447] = "Living Magma", -- Lord Roccor
+			[229783] = "Spawn of Bael'Gar", -- Bael'Gar
+			[230079] = "Flame Geyser", -- Lord Incendius
+			[230798] = "Flamewaker", -- Ambassador Flamelash
+			[226314] = "Moira Bronzebeard", -- Emperor Dagran Thaurissan
+			[230993] = "Twilight's Hammer Ambassador", -- Emperor Dagran Thaurissan
+			[231006] = "Avatar of Ragnaros" -- Emperor Dagran Thaurissan
+	},
 	TBC = {
 		-- Karazhan
 			--[[
@@ -1130,9 +1160,12 @@ local BossAdds = {
 			[34815] = "Felflame Infernal", -- Lord Jaraxxus
 			[34826] = "Mistress of Pain", -- Lord Jaraxxus
 			-- Faction Champions START
-				-- Horde
-				[35465] = "Zhaagrym", -- Harkzog's Demon pet
-				[35610] = "Cat", -- Ruj'kah's Beast pet
+				-- Champion of the Alliance
+					[35465] = "Zhaagrym", -- Serissa Grimdabbler's Demon pet
+					[35610] = "Cat", -- Alyssia Moonstalker's Beast pet				
+				-- Champion of the Horde
+					[35465] = "Zhaagrym", -- Harkzog's Demon pet
+					[35610] = "Cat", -- Ruj'kah's Beast pet
 			-- Faction Champions END
 			[34606] = "Frost Sphere", -- Anub'arak
 			[34607] = "Nerubian Burrower", -- Anub'arak (Phase 1)
@@ -1366,31 +1399,38 @@ local BossAdds = {
 			[139057] = "Nazmani Bloodhexer", -- Zul, Reborn
 			[139381] = "N'raqi Destroyer", -- Mythrax the Unraveler
 			[138324] = "Xalzaix", -- Mythrax the Unraveler (Mythic)
-			-- What is the difference between these? Why do we need two creatureIDs?
 			[138529] = "Dark Young", -- G'huun
-			[134635] = "Dark Young", -- G'huun
+			--[134635] = "Dark Young", -- G'huun ??? Is this the same as previous ??
 			[134590] = "Blightspreader Tendril", -- G'huun (Heroic)
 			[134118] = "Reorigination Drive", -- G'huun
 			[134010] = "Gibbering Horror", -- G'huun
 
 		-- Battle of Dazar'alor
-			[147895] = "Rezani Disciple", -- Champion of the Light
-			[147896] = "Zandalari Crusader", -- Champion of the Light
-			[144998] = "Death Specter", -- Grong
-			[145273] = "The Hand of In'zashi", -- Opulence
-			[145274] = "Yalat's Bulwark", -- Opulence
-			[146320] = "Prelate Za'lan", -- King Rastakhan
-			[146322] = "Siegebreaker Roka", -- King Rastakhan
-			[146326] = "Headhunter Gal'wana", -- King Rastakhan (Heroic)
-			[146491] = "Phantom of Retribution", -- King Rastakhan
-			[146492] = "Phantom of Rage", -- King Rastakhan
-			[146493] = "Phantom of Slaughter", -- King Rastakhan (Heroic)
-			[146251] = "Sister Katherine", -- Stormwall Blockade
-			[146253] = "Brother Joseph", -- Stormwall Blockade
-			[147180] = "Kul Tiran Corsair", -- Lady Jaina Proudmoore
-			[147531] = "Kul Tiran Corsair", -- Lady Jaina Proudmoore
-			[148890] = "Wall of Ice", -- Lady Jaina Proudmoore
-			[149144] = "Jaina's Tide Elemental", -- Lady Jaina Proudmoore
+			-- Alliance: Champion of the Light -> Jadefire Masters -> Grong the Revenant
+				[147895] = "Rezani Disciple", -- Champion of the Light (Alliance)
+				[147896] = "Zandalari Crusader", -- Champion of the Light (Alliance)
+				[144998] = "Death Specter", -- Grong, the Revenant (Alliance)
+			-- Horde: Champion of the Light -> Grong, the Jungle Lord -> Jadefire Masters
+				[145898] = "Anointed Disciple", -- Champion of the Light (Horde)
+				[145903] = "Darkforged Crusader", -- Champion of the Light (Horde)
+				[144876] = "Apetagonizer 3000", -- Grong, the Jungle Lord (Horde)
+				[149611] = "Apetagonizer 3000", -- Grong, the Jungle Lord (Horde)
+			-- Alliance Flashback (Horde become Alliance with Alliance Racials)
+				[145273] = "The Hand of In'zashi", -- Opulence
+				[145274] = "Yalat's Bulwark", -- Opulence
+				[146320] = "Prelate Za'lan", -- King Rastakhan
+				[146322] = "Siegebreaker Roka", -- King Rastakhan
+				[146326] = "Headhunter Gal'wana", -- King Rastakhan (Heroic)
+				[146491] = "Phantom of Retribution", -- King Rastakhan
+				[146492] = "Phantom of Rage", -- King Rastakhan
+				[146493] = "Phantom of Slaughter", -- King Rastakhan (Heroic)
+			-- Horde Flashback (Alliance become Horde with Horde Racials)
+				[146251] = "Sister Katherine", -- Stormwall Blockade
+				[146253] = "Brother Joseph", -- Stormwall Blockade
+				[147180] = "Kul Tiran Corsair", -- Lady Jaina Proudmoore
+				[147531] = "Kul Tiran Corsair", -- Lady Jaina Proudmoore
+				[148890] = "Wall of Ice", -- Lady Jaina Proudmoore
+				[149144] = "Jaina's Tide Elemental", -- Lady Jaina Proudmoore
 
 		-- Crucible of Storms
 			[144996] = "Visage from Beyond", -- The Restless Cabal
@@ -1524,6 +1564,32 @@ local RaidBosses = {
 			[15517] = "Ouro",
 			[15589] = "Eye of C'Thun", -- C'thun (Phase 1)
 			[15727] = "C'Thun", -- C'thun (Phase 2)
+
+		-- Blackrock Depths (WoW 20th Anniversary Update, limited time event during TWW)
+			[230993] = "Lord Roccor",
+			[226303] = "Bael'Gar",
+			[226304] = "Lord Incendius",
+			[226306] = "Golem Lord Argelmach", -- Golem Lord Argelmach ("Phase 1")
+			[230216] = "Magmatron Mk. II", -- Golem Lord Argelmach
+			[230219] = "Arcanotron Mk. II", -- Golem Lord Argelmach
+			[230217] = "Toxitron Mk. II", -- Golem Lord Argelmach
+			[230218] = "Electron Mk. II", -- Golem Lord Argelmach
+			-- The Seven START
+				-- 7 bosses share a health pool, but only 3 of them are
+				-- "Corporeal" and can be damaged or interrupted at the time.
+				-- Anger'rel and Gloom'rel are always "Corporeal" and the third
+				-- buff jumps between the rest of the bosses.
+				[226310] = "Doom'rel", -- The Seven (Empowered 1st)
+				--[226307] = "Anger'rel", -- The Seven (Always Empowered, doesn't get Bossframe)
+				--[226313] = "Gloom'rel", -- The Seven (Always Empowered, doesn't get Bossframe)
+				[226309] = "Dope'rel", -- The Seven (Empowered 2nd)
+				[226312] = "Seeth'rel", -- The Seven (Empowered 4th)
+				[226311] = "Hate'rel", -- The Seven (Empowered 3rd)
+				[226308] = "Vile'rel", -- The Seven (Empowered 5th)
+			-- The Seven END
+			[226316] = "General Angerforge",
+			[226302] = "Ambassador Flamelash",
+			[226305] = "Emperor Dagran Thaurissan"
 	},
 	TBC = {
 		-- Karazhan
@@ -1680,21 +1746,36 @@ local RaidBosses = {
 			[34797] = "Icehowl", -- Northrend Beasts (Phase 3)
 			[34780] = "Lord Jaraxxus",
 			-- Faction Champions START
-				-- Horde
-				--[34441] = "Vivienne Blackwhisper", -- Shadow Priest
-				--[34444] = "Thrakgar", -- Resto Shaman
-				--[34445] = "Liandra Suncaller", -- Holy Paladin
-				--[34447] = "Caiphus the Stern", -- Discipline Priest
-				--[34448] = "Ruj'kah", -- Hunter
-				--[34449] = "Ginselle Blightslinger", -- Mage
-				--[34450] = "Harkzog", -- Warlock
-				--[34451] = "Birana Stormhoof", -- Horde Balance Druid
-				--[34453] = "Narrhok Steelbreaker", -- Warrior
-				--[34454] = "Maz'dinah", -- Rogue
-				--[34455] = "Broln Stouthorn", -- Enhancement Shaman
-				--[34456] = "Malithas Brightblade", -- Retribution Paladin
-				--[34458] = "Gorgrim Shadowcleave", -- Death Knight
-				--[34459] = "Erin Misthoof", -- Restoration Druid
+				-- Champions of the Alliance
+					[34460] = "Kavina Grovesong", -- Balance Druid
+					[34461] = "Tyrius Duskblade", -- Frost Death Knight
+					[34463] = "Shaabad", -- Enhancement Shaman
+					[34465] = "Velanaa", -- Holy Paladin
+					[34466] = "Anthar Forgemender", -- Discipline Priest
+					[34467] = "Alyssia Moonstalker", -- Survival Hunter + Cat
+					[34468] = "Noozle Whizzlestick", -- Arcane Mage
+					[34469] = "Melador Valestrider", -- Restoration Druid
+					[34470] = "Saamul", -- Restoration Shaman
+					[34471] = "Baelnor Lightbearer", -- Retribution Paladin
+					[34472] = "Irieth Shadowstep", -- Subtlety Rogue
+					[34473] = "Brienna Nightfell", -- Shadow Priest
+					[34474] = "Serissa Grimdabbler", -- Affliction Warlock + Zhaagrym (Felhunter pet)
+					[34475] = "Shocuul", -- Arms Warrior
+				-- Champions of the Horde
+					[34441] = "Vivienne Blackwhisper", -- Shadow Priest
+					[34444] = "Thrakgar", -- Restoration Shaman
+					[34445] = "Liandra Suncaller", -- Holy Paladin
+					[34447] = "Caiphus the Stern", -- Discipline Priest
+					[34448] = "Ruj'kah", -- Survival Hunter + Cat
+					[34449] = "Ginselle Blightslinger", -- Arcane Mage
+					[34450] = "Harkzog", -- Affliction Warlock + Zhaagrym (Felhunter pet)
+					[34451] = "Birana Stormhoof", -- Balance Druid
+					[34453] = "Narrhok Steelbreaker", -- Arms Warrior
+					[34454] = "Maz'dinah", -- Subtlety Rogue
+					[34455] = "Broln Stouthorn", -- Enhancement Shaman
+					[34456] = "Malithas Brightblade", -- Retribution Paladin
+					[34458] = "Gorgrim Shadowcleave", -- Frost Death Knight
+					[34459] = "Erin Misthoof", -- Restoration Druid
 			-- Faction Champions END
 			[34496] = "Eydis Darkbane", -- Twin Val'kyr
 			[34497] = "Fjola Lightbane", -- Twin Val'kyr
@@ -1821,7 +1902,8 @@ local RaidBosses = {
 			[60583] = "Protector Kaolan", -- Protectors of the Endless
 			[60585] = "Elder Regail", -- Protectors of the Endless
 			[60586] = "Elder Asani", -- Protectors of the Endless
-			[62442] = "Tsulong",
+			[62442] = "Tsulong", -- Tsulong During the Night
+			--[62442] = "Tsulong", -- Tsulong During the Day (Friendly)
 			[62983] = "Lei Shi",
 			[60999] = "Sha of Fear",
 
@@ -1966,7 +2048,8 @@ local RaidBosses = {
 			[109040] = "Arcanist Tel'arn", -- High Botanist Tel'arn (Mythic)
 			[103758] = "Star Augur Etraeus",
 			[106643] = "Elisande", -- Grand Magistrix Elisande
-			[104154] = "Gul'dan",
+			[104154] = "Gul'dan", -- Gul'dan
+			[111022] = "The Demon Within", -- Gul'dan (Mythic)
 
 		-- Tomb of Sargeras
 			[115844] = "Goroth",
@@ -2015,22 +2098,30 @@ local RaidBosses = {
 			[132998] = "G'huun",
 
 		-- Battle of Dazar'alor
-			[144683] = "Ra'wani Kanae", -- Champion of the Light
-			[144691] = "Ma'ra Grimfang", -- Jadefire Masters
-			[144692] = "Anathos Firecaller", -- Jadefire Masters
-			[144638] = "Grong the Revenant",
-			[145261] = "Opulence",
-			[144747] = "Pa'ku's Aspect", -- Conclave of the Chosen
-			[144767] = "Gonk's Aspect", -- Conclave of the Chosen
-			[144941] = "Akunda's Aspect", -- Conclave of the Chosen
-			[144963] = "Kimbul's Aspect", -- Conclave of the Chosen
-			[145616] = "King Rastakhan", -- King Rastakhan
-			[145644] = "Bwonsamdi", -- King Rastakhan
-			[144796] = "High Tinker Mekkatorque",
-			--[146251] = "Sister Katherine", -- Stormwall Blockade
-			--[146253] = "Brother Joseph", -- Stormwall Blockade
-			[146256] = "Laminaria", -- Stormwall Blockade
-			[146409] = "Lady Jaina Proudmoore",
+			-- Alliance: Champion of the Light -> Jadefire Masters -> Grong the Revenant
+				[144683] = "Ra'wani Kanae", -- Champion of the Light (Alliance)
+				[144691] = "Ma'ra Grimfang", -- Jadefire Masters (Alliance)
+				[144692] = "Anathos Firecaller", -- Jadefire Masters (Alliance)
+				[144638] = "Grong", -- Grong, the Revenant (Alliance)
+			-- Horde: Champion of the Light -> Grong, the Jungle Lord -> Jadefire Masters
+				[144680] = "Frida Ironbellows", -- Champion of the Light (Horde)
+				[144637] = "Grong", -- Grong, the Jungle Lord (Horde)
+				[144693] = "Manceroy Flamefist", -- Jadefire Masters (Horde)
+				[144690] = "Mestrah", -- Jadefire Masters (Horde)
+			-- Alliance Flashback (Horde become Alliance with Alliance Racials)
+				[145261] = "Opulence",
+				[144747] = "Pa'ku's Aspect", -- Conclave of the Chosen
+				[144767] = "Gonk's Aspect", -- Conclave of the Chosen
+				[144963] = "Kimbul's Aspect", -- Conclave of the Chosen
+				[144941] = "Akunda's Aspect", -- Conclave of the Chosen
+				[145616] = "King Rastakhan", -- King Rastakhan
+				[145644] = "Bwonsamdi", -- King Rastakhan
+			-- Horde Flashback (Alliance become Horde with Horde Racials)
+				[144796] = "High Tinker Mekkatorque",
+				--[146251] = "Sister Katherine", -- Stormwall Blockade
+				--[146253] = "Brother Joseph", -- Stormwall Blockade
+				[146256] = "Laminaria", -- Stormwall Blockade
+				[146409] = "Lady Jaina Proudmoore",
 
 		-- Crucible of Storms
 			[144755] = "Zaxasj the Speaker", -- The Restless Cabal
