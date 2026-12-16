@@ -1582,10 +1582,22 @@ local BossAdds = {
 	},
 	Midnight = {
 		-- The Dreamrift
+			[249341] = "Colossal Horror", -- Chimaerus the Undreamt God (Phase 1)
+			[256474] = "Colossal Horror", -- Chimaerus the Undreamt God (Phase 2)
+			[257691] = "Colossal Horror", -- Chimaerus the Undreamt God (Phase 2)
 
 		-- The Voidspire
+			[252918] = "Abyssal Voidshaper", -- Imperator Averzian
+			[257950] = "Abyssal Malus", -- Imperator Averzian (Mythic)
+			[256757] = "Voidbound Annihilator", -- Imperator Averzian
+			[246665] = "Concentrated Void", -- Fallen-King Salhadaar
+			[245113] = "Rift Simulacrum", -- Crown of the Cosmos (Phase 2-3)
 
 		-- March on Quel'Danas
+			[246729] = "Light Ember", -- Belo'ren, Child of Al'ar
+			[246728] = "Void Ember", -- Belo'ren, Child of Al'ar
+			[260906] = "Termination Matrix", -- Midnight Falls
+			[250616] = "Dusk Crystal", -- Midnight Falls (Friendly)
 
 		-- Sporefall
 
@@ -2379,10 +2391,26 @@ local RaidBosses = {
 	},
 	Midnight = {
 		-- The Dreamrift
+			[245569] = "Chimaerus, the Undreamt God",
 
 		-- The Voidspire
+			[240435] = "Imperator Averzian",
+			[240434] = "Vorasius",
+			[240432] = "Fallen-King Salhadaar",
+			[242056] = "Vaelgor", -- Vaelgor & Ezzorak
+			[244552] = "Ezzorak", -- Vaelgor & Ezzorak
+			[240438] = "War Chaplain Senn", -- Lightblinded Vanguard
+			[240431] = "General Amias Bellamy", -- Lightblinded Vanguard
+			[240437] = "Commander Venel Lightblood", -- Lightblinded Vanguard
+			[240430] = "Alleria Windrunner", -- Crown of the Cosmos (Phase 2-3)
+			[243805] = "Morium", -- Crown of the Cosmos (Phase 1 & 3)
+			[243810] = "Demiar", -- Crown of the Cosmos (Phase 1 & 3)
+			[243811] = "Vorelus", -- Crown of the Cosmos (Phase 1 & 3)
 
 		-- March on Quel'Danas
+			[240387] = "Belo'ren, Child of Al'ar",
+			[240391] = "L'ura", -- Midnight Falls
+			[257959] = "L'ura", -- Midnight Falls (There are 2 L'ura's in the Phase 3, maybe this is the 2nd one?)
 
 		-- Sporefall
 
