@@ -1536,6 +1536,9 @@ local BossAdds = {
 			[200943] = "Electrified Colossal Stormfiend", -- Raszageth the Storm-Eater (Mythic)
 
 		-- Aberrus, the Shadowed Crucible
+			[199703] = "Magma Mystic", -- Assault of the Zaqali
+			[203230] = "Dragonfire Golem", -- The Vigilant Steward, Zskarn (Spawns when boss hits 100 Energy)
+			[202969] = "Empty Recollection", -- Scalecommander Sarkareth (Mythic)
 
 		-- Amirdrassil, the Dream's Hope
 	},
@@ -2276,6 +2279,19 @@ local RaidBosses = {
 			[189492] = "Raszageth the Storm-Eater",
 
 		-- Aberrus, the Shadowed Crucible
+			[201261] = "Kazzara, the Hellforged",
+			[201774] = "Essence of Shadow", -- The Amalgamation Chamber (Phase 1)
+			[201773] = "Eternal Blaze", -- The Amalgamation Chamber (Phase 1)
+			[201934] = "Shadowflame Amalgamation", -- The Amalgamation Chamber (Phase 2)
+			[200912] = "Neldris", -- The Forgotten Experiments
+			[200913] = "Thadrion", -- The Forgotten Experiments (Spawns when Neldris hits 50% HP)
+			[200918] = "Rionthus", -- The Forgotten Experiments (Spawns when Thadrion hits 50% HP)
+			[199659] = "Warlord Kagni", -- Assault of the Zaqali
+			[201320] = "Rashok", -- Rashok, the Elder
+			[202375] = "Zskarn", -- The Vigilant Steward, Zskarn
+			[201579] = "Magmorax",
+			[201668] = "Neltharion", -- Echo of Neltharion
+			[201754] = "Scalecommander Sarkareth",
 
 		-- Amirdrassil, the Dream's Hope
 	},
