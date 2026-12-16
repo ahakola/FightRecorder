@@ -1554,6 +1554,12 @@ local BossAdds = {
 	},
 	TWW = {
 		-- Nerub-ar Palace
+			[216205] = "Ravenous Spawn", -- Ulgrax the Devourer
+			[227300] = "Bile-Soaked Spawn", -- Ulgrax the Devourer (Mythic)
+			[221667] = "Lost Watcher", -- The Bloodbound Horror
+			[221945] = "Forgotten Harbinger", -- The Bloodbound Horror
+			[223318] = "Devoted Worshipper", -- Queen Ansurek (Phase 2)
+			[221863] = "Summoned Acolyte", -- Queen Ansurek (Phase 3)
 
 		-- Liberation of Undermine
 
@@ -2318,6 +2324,15 @@ local RaidBosses = {
 	},
 	TWW = {
 		-- Nerub-ar Palace
+			[215657] = "Ulgrax the Devourer",
+			[214502] = "The Bloodbound Horror",
+			[214503] = "Sikran", -- Sikran, Captain of the Sureki
+			[214504] = "Rasha'nan",
+			[214506] = "Broodtwister Ovi'nax",
+			[228470] = "Nexus-Princess Ky'veza", -- Or 217748, or 218425 ??? Which one is correct, 217748 would fit the other bosses ??
+			[217489] = "Anub'arash", -- The Silken Court
+			[217491] = "Skeinspinner Takazj", -- The Silken Court
+			[218370] = "Queen Ansurek",
 
 		-- Liberation of Undermine
 
