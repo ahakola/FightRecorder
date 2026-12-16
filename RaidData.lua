@@ -1499,6 +1499,20 @@ local BossAdds = {
 			[177892] = "Mawforged Goliath", -- Sylvanas Windrunner (Phase 2)
 
 		-- Sepulcher of the First Ones
+			[184522] = "Vigilant Custodian", -- Vigilant Guardian
+			[182311] = "Pre-Fabricated Sentry", -- Vigilant Guardian
+			[184140] = "Xy Acolyte", -- Artificer Xy'mox (Intermission @ 75% & 50% HP)
+			[181244] = "Domination Core", -- Dausegne, the Fallen Oracle
+			[182822] = "Withering Seed", -- Prototype Pantheon (Phase 2-3) (Friendly)
+			[184738] = "Guardian Automa", -- Lihuvim, Principal Architect [Bossframe visible during "Synthesize" cast]
+			[182053] = "Degeneration Automa", -- Lihuvim, Principal Architect [Bossframe visible during "Synthesize" cast]
+			[184737] = "Acquisitions Automa", -- Lihuvim, Principal Architect [Bossframe visible during "Synthesize" cast]
+			[184126] = "Defense Matrix Automa", -- Lihuvim, Principal Architect (Heroic) [Bossframe visible during "Synthesize" cast]
+			[184493] = "Anduin's Hope", -- Anduin Wrynn (Phase 1-2) (Friendly)
+			[183463] = "Remnant of a Fallen King", -- Anduin Wrynn (Intermissions)
+			[183671] = "Monstrous Soul", -- Anduin Wrynn (Intermissions) (Heroic)
+			[183138] = "Inchoate Shadow", -- Lords of Dread (Starts with 1 HP and leeches raid -> "Inchoate Shadow" becomes "Corporeal Shadow" at full HP)
+			[183945] = "Unstable Matter" -- Rygelon
 	},
 	DF = {
 		-- Vault of the Incarnates
@@ -2213,6 +2227,21 @@ local RaidBosses = {
 			[175732] = "Sylvanas Windrunner",
 
 		-- Sepulcher of the First Ones
+			[180773] = "Vigilant Guardian",
+			[181395] = "Skolex", -- Skolex, the Insatiable Ravener
+			[183501] = "Artificer Xy'mox",
+			[181224] = "Dausegne", -- Dausegne, the Fallen Oracle
+			[181549] = "Prototype of War", -- Prototype Pantheon (Phase 1/3)
+			[181551] = "Prototype of Duty", -- Prototype Pantheon (Phase 1/3)
+			[181546] = "Prototype of Renewal", -- Prototype Pantheon (Phase 2/3)
+			[181548] = "Prototype of Absolution", -- Prototype Pantheon (Phase 2/3)
+			[182169] = "Lihuvim", -- Lihuvim, Principal Architect
+			[180906] = "Halondrus", -- Halondrus the Reclaimer
+			[181954] = "Anduin Wrynn",
+			[181398] = "Mal'Ganis", -- Lords of Dread
+			[181399] = "Kin'tessa", -- Lords of Dread
+			[182777] = "Rygelon",
+			[180990] = "The Jailer"
 	},
 	DF = {
 		-- Vault of the Incarnates
