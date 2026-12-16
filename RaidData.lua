@@ -1605,6 +1605,17 @@ local BossAdds = {
 		-- The Tidebound Grotto
 
 		-- The Venomous Abyss
+			[263473] = "Echo of Jawae", -- Nek'zali the Soulcoiler
+			[260766] = "Venom Coagulation", -- Entombed Sentinels
+			[261584] = "Mor'zahi", -- The Lost Explorers (You don't do any damage to this, so marking it as an add)
+			[264023] = "Spawn of Vexhul", -- The Twin Fangs
+			[261521] = "Spiteful Soulcoiler", -- The Coiled Altar
+			[259555] = "Gore Rattle", -- Ula'tek
+			[267460] = "Venomous Heart", -- Ula'tek
+			[263942] = "Blightscale Wretch", -- Ula'tek
+			[273577] = "Blightscale Shrieker", -- Ula'tek
+			[268164] = "Doomscale Egg", -- Ula'tek
+			[269200] = "Weakened Doomscale", -- Ula'tek
 
 		-- The Unbinding of Kith'ix
 	}
@@ -2417,8 +2428,23 @@ local RaidBosses = {
 			[238693] = "Rotmire",
 
 		-- The Tidebound Grotto
+			[252959] = "Nymrissa Wavecaller",
 
 		-- The Venomous Abyss
+			[259927] = "Nek'zali the Soulcoiler",
+			[258557] = "Breath of Ula'tek", -- Entombed Sentinels
+			[258558] = "Blood of Ula'tek", -- Entombed Sentinels
+			--[261584] = "Mor'zahi", -- The Lost Explorers (You don't kill this, so marking it as an add)
+			[261843] = "Scrollsage Epu", -- The Lost Explorers (Changed in 12.1.5, previously Scrollsage Iku)
+			[261835] = "First Mate Nema", -- The Lost Explorers (Changed in 12.1.5, previously First Mate Nama)
+			[261848] = "Trader Gebbo", -- The Lost Explorers
+			[259181] = "Vashnik", -- Vashnik the Malignant
+			[257347] = "Sszorak",
+			[257361] = "Vexhul", -- The Twin Fangs
+			[257368] = "Ithraz", -- The Twin Fangs
+			[257911] = "Zul'jan", -- The Coiled Altar
+			[259854] = "Hex Lord Malacrass", -- The Coiled Altar
+			[268956] = "Ula'tek",
 
 		-- The Unbinding of Kith'ix
 	}
