@@ -2662,6 +2662,8 @@ local orderTable = {
 			[1327] = 12, -- The Worldcore
 			[1328] = 12, -- The Gearhold
 
+		-- [PH] World of Warcraft: The Last Titan
+
 	},
 	["instanceOrder"] = { -- Raid instances
 		-- Classic
@@ -2768,6 +2770,8 @@ local orderTable = {
 			[1327] = 8, -- The Worldcore
 			[1328] = 9, -- The Gearhold *
 			-- *) Are these supposed to be instanced replacements for world bosses?
+
+		-- [PH] World of Warcraft: The Last Titan
 
 	},
 	["encounterOrder"] = { -- Encounters
@@ -3353,6 +3357,9 @@ local orderTable = {
 
 			-- The Gearhold
 				[3549] = 1, -- Noctinaxx
+
+		-- [PH] World of Warcraft: The Last Titan
+
 	}
 }
 ns.orderTable = orderTable
