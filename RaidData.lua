@@ -945,6 +945,23 @@ local RaidEncounterIDs = {
 		[1324] = {
 			[3513] = "Kith'ix",
 		},
+
+		-- The Worldcore
+		[1327] = {
+			[3540] = "Azhemoth",
+			[3541] = "Keth'rezar, Oblivion's Grasp",
+			[3542] = "Forgewatcher Eccutus",
+			[3543] = "Vixilath",
+			[3545] = "Gemellus Prime",
+			[3544] = "The Oracle",
+			[3546] = "Echo of Archaedas",
+			[3547] = "Xal'atath",
+		},
+
+		-- The Gearhold
+		[1328] = {
+			[3549] = "Noctinaxx",
+		}
 	}
 }
 for _, v in pairs(RaidEncounterIDs) do
@@ -1621,6 +1638,48 @@ local BossAdds = {
 			[268190] = "Venomous Hulk", -- Kith'ix
 			[268192] = "Voidweaver", -- Kith'ix
 			[268201] = "Mindstinger Egg", -- Kith'ix
+
+		-- The Worldcore
+		--[[
+			[271787] = "Unbound Azerite", -- Azhemoth (Phase 2)
+			[273091] = "Azerite Shardling", -- Azhemoth (Phase 2)
+			[npcId missing] = "Explosive Geode", -- Azhemoth (Phase 1) (Mythic)
+
+			[271081] = "Phantasmal Echo", -- Keth'rezar, Oblivion's Grasp ***
+
+			[275731] = "Forgewatcher Matrix", -- Forgewatcher Eccutus
+			[276499] = "Holographic Watcher", -- Forgewatcher Eccutus
+			--[276523] = "Targeting Signature Decoy", -- Forgewatcher Eccutus ***
+
+			[276341] = "Winged Horror", -- Vixilath (Heroic)
+			[270850] = "Voidbound Burrower", -- Vixilath (WCL)
+			[276338] = "Voidbound Burrower", -- Vixilath (WH)
+			[npcId missing] = "The Oracle", -- Vixilath (Mythic)
+
+			[274613] = "High Exarch Turalyon", -- The Oracle
+			[274614] = "Arator", -- The Oracle
+			[274620] = "Lightforged Battlemage", -- The Oracle
+			[274665] = "Fervid Warrior", -- The Oracle
+			[274666] = "Loneliness Manifest", -- The Oracle (Friendly)
+			[277657] = "Ravenous Shade", -- The Oracle
+			[npcId missing] = "Lightforged Construct", -- The Oracle (Mythic)
+			[npcId missing] = "Devouring Phantasm", -- The Oracle
+
+			[275377] = "Worldcore Warder", -- Echo of Archaedas
+			[276012] = "Containment Apparatus", -- Echo of Archaedas
+			[279109] = "Corrupted Custodian", -- Echo of Archaedas
+			--[275381] = "Holographic Custodian", -- Echo of Archaedas ***
+			--[277002] = "The Dark Eclipse", -- Echo of Archaedas ***
+			--[276590] = "Worldcore Mainframe", -- Echo of Archaedas ***
+			-- *** No Damage Taken in logs !!!
+		]]--
+
+		-- The Gearhold
+		--[[
+			[265256] = "Azerite Crystal", -- Noctinaxx
+			[npcId missing] = "Living Crystal", -- Noctinaxx (Mythic)
+			[npcId missing] = "Living Crystal" -- Noctinaxx (Mythic)
+		]]--
 	}
 }
 for _, v in pairs(BossAdds) do
@@ -2451,6 +2510,26 @@ local RaidBosses = {
 
 		-- The Unbinding of Kith'ix
 			[267861] = "Kith'ix",
+
+		-- The Worldcore
+		--[[
+			[271466] = "Azhemoth", -- encounterName might be "Azerite Elemental"?
+			[266276] = "Keth'rezar", -- Keth'rezar, Oblivion's Grasp
+			[266404] = "Forgewatcher Eccutus",
+			[266400] = "Vixilath",
+			[266913] = "Gemellus Prime", -- Gemellus Prime
+			[275579] = "Gemellus", -- Gemellus Prime
+			[275580] = "Gemellus Minoris", -- Gemellus Prime
+			[npcId missing] = "Mercurial Gemellus", -- Gemellus Prime (Heroic)
+			[274608] = "The Oracle",
+			[272770] = "Echo of Archaedas",
+			[npcId missing] = "Xal'atath",
+		]]--
+
+		-- The Gearhold
+		--[[
+			[265255] = "Noctinaxx"
+		]]--
 	}
 }
 for _, v in pairs(RaidBosses) do
@@ -2580,6 +2659,8 @@ local orderTable = {
 			[1317] = 12, -- The Tidebound Grotto
 			[1320] = 12, -- The Venomous Abyss
 			[1324] = 12, -- The Unbinding of Kith'ix
+			[1327] = 12, -- The Worldcore
+			[1328] = 12, -- The Gearhold
 
 	},
 	["instanceOrder"] = { -- Raid instances
@@ -2684,6 +2765,8 @@ local orderTable = {
 			[1317] = 5, -- The Tidebound Grotto *
 			[1320] = 6, -- The Venomous Abyss
 			[1324] = 7, -- The Unbinding of Kith'ix *
+			[1327] = 8, -- The Worldcore
+			[1328] = 9, -- The Gearhold *
 			-- *) Are these supposed to be instanced replacements for world bosses?
 
 	},
@@ -3258,6 +3341,18 @@ local orderTable = {
 			-- The Unbinding of Kith'ix
 				[3513] = 1, -- Kith'ix
 
+			-- The Worldcore
+				[3540] = 1, -- Azhemoth
+				[3541] = 2, -- Keth'rezar, Oblivion's Grasp
+				[3542] = 3, -- Forgewatcher Eccutus
+				[3543] = 4, -- Vixilath
+				[3545] = 5, -- Gemellus Prime
+				[3544] = 6, -- The Oracle
+				[3546] = 7, -- Echo of Archaedas
+				[3547] = 8, -- Xal'atath
+
+			-- The Gearhold
+				[3549] = 1, -- Noctinaxx
 	}
 }
 ns.orderTable = orderTable
