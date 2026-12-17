@@ -1,7 +1,7 @@
-## Interface: 40402, 50504, 120105
+## Interface: 40402, 50504, 120200
 ## Author: Sanex (Arathor EU)
 ## Title: Fight Recorder Lite
-## Version: 20261128
+## Version: 20261216
 ## Notes: Fight Recorder Lite
 ## OptionalDeps: FightRecorder
 ## SavedVariables: FightRecorderBossData
